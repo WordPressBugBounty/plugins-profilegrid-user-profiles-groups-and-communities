@@ -1228,18 +1228,105 @@ class PM_request {
 		$default_caps = isset( $wp_roles->roles[ $default_role ]['capabilities'] ) && is_array( $wp_roles->roles[ $default_role ]['capabilities'] )
 			? $wp_roles->roles[ $default_role ]['capabilities']
 			: array();
+		$privileged_core_caps = $this->pg_get_privileged_core_registration_capabilities();
 
 		foreach ( $user_caps as $capability => $granted ) {
 			if ( empty( $granted ) ) {
 				continue;
 			}
 
-			if ( empty( $default_caps[ $capability ] ) ) {
+			if ( ! empty( $default_caps[ $capability ] ) ) {
+				continue;
+			}
+
+			if ( in_array( $capability, $privileged_core_caps, true ) ) {
 				return false;
 			}
 		}
 
 		return true;
+	}
+
+	/**
+	 * Get WordPress core capabilities that public registration must not elevate.
+	 *
+	 * Custom capabilities are intentionally excluded so an administrator can
+	 * associate a limited plugin-specific role with an open ProfileGrid group.
+	 *
+	 * @return string[]
+	 */
+	private function pg_get_privileged_core_registration_capabilities() {
+		return array(
+			'activate_plugins',
+			'create_users',
+			'delete_others_pages',
+			'delete_others_posts',
+			'delete_pages',
+			'delete_plugins',
+			'delete_posts',
+			'delete_private_pages',
+			'delete_private_posts',
+			'delete_published_pages',
+			'delete_published_posts',
+			'delete_themes',
+			'delete_users',
+			'edit_dashboard',
+			'edit_files',
+			'edit_others_pages',
+			'edit_others_posts',
+			'edit_pages',
+			'edit_plugins',
+			'edit_posts',
+			'edit_private_pages',
+			'edit_private_posts',
+			'edit_published_pages',
+			'edit_published_posts',
+			'edit_theme_options',
+			'edit_themes',
+			'edit_users',
+			'erase_others_personal_data',
+			'export',
+			'export_others_personal_data',
+			'import',
+			'install_plugins',
+			'install_themes',
+			'level_1',
+			'level_2',
+			'level_3',
+			'level_4',
+			'level_5',
+			'level_6',
+			'level_7',
+			'level_8',
+			'level_9',
+			'level_10',
+			'list_users',
+			'manage_categories',
+			'manage_links',
+			'manage_network',
+			'manage_network_options',
+			'manage_network_plugins',
+			'manage_network_themes',
+			'manage_network_users',
+			'manage_options',
+			'manage_privacy_options',
+			'moderate_comments',
+			'promote_users',
+			'publish_pages',
+			'publish_posts',
+			'read_private_pages',
+			'read_private_posts',
+			'remove_users',
+			'resume_plugins',
+			'resume_themes',
+			'switch_themes',
+			'unfiltered_html',
+			'unfiltered_upload',
+			'update_core',
+			'update_plugins',
+			'update_themes',
+			'upload_files',
+		);
 	}
 
 	public function pm_admin_notification_message_html( $post, $gid, $fields, $exclude = array() ) {

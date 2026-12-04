@@ -5,7 +5,7 @@ Tags: user profile, community, membership, profile, profile-widget
 Requires at least: 3.5
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 6.0.0.7
+Stable tag: 6.0.0.8
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -664,6 +664,9 @@ Yes, you can change field order of custom fields by drag and drop method in dash
 18. Dashboard Area - All the shortcodes associated with ProfileGrid.
 
 == Changelog ==
+
+= 6.0.0.8: December 2, 2026 =
+* Fixed: Restored Associated WP Role assignment during front-end registration for roles with custom capabilities while continuing to block elevated WordPress core capabilities.
 
 = 6.0.0.7: November 17, 2026 =
 * Security: Prevented group leaders from changing internal group options and blocked PHP object instantiation when stored group options are read. Thanks to Ananda Dhakal (Patchstack) for responsibly reporting the issue.
@@ -1658,6 +1661,9 @@ Yes, you can change field order of custom fields by drag and drop method in dash
 
 
 == Upgrade Notice ==
+
+= 6.0.0.8: December 2, 2026 =
+Restores group-specific WordPress role assignment for safe custom capabilities while preserving registration privilege-escalation protection.
 
 = 6.0.0.7: November 17, 2026 =
 Hardens authorization for user-data shortcodes, blocks, payment retries, and group settings storage, and restores User Blogs Load More when cached pages contain an expired security nonce.
