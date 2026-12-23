@@ -3650,61 +3650,201 @@ form#pm_add_email_template .uiminput.pg-add-email-template-body #wp-email_body-w
 }
 
 
-/* RM Deactivate Feedback Dialog */
-
-.pmagic .pg-deactivate-feedback-dialog-input-wrapper {
-    margin: 10px auto;
-    width: 100%;
-    float: left;
+#pg-deactivate-feedback-dialog:not([open]) {
+    display: none;
 }
 
-.pmagic .pg-deactivate-feedback-dialog-input-wrapper input[type=radio] {
-    float: left;
-    margin: 0px 8px 0px 0px;
+#pg-deactivate-feedback-dialog {
+    --pg-feedback-accent: #13704e;
+    box-sizing: border-box;
+    width: min(35rem, calc(100% - 1.5rem));
+    max-height: calc(100% - 1.5rem);
+    overflow: auto;
+    padding: 0;
+    border: 1px solid #dcdcde;
+    border-radius: 12px;
+    background: #fff;
+    color: #1d2327;
+    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.22);
 }
 
-.pmagic .pg-deactivate-feedback-dialog-input-wrapper label {
-    float: left;
+#pg-deactivate-feedback-dialog[open],
+#pg-deactivate-feedback-dialog form {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
 }
 
-.pmagic .pg-modal-view .pg-modal-footer input {
-    display: inline-block;
-    color: #fff;
-    border: none;
-    background: #0DB14B;
-    transition: .1s;
+#pg-deactivate-feedback-dialog::backdrop {
+    background: rgba(29, 35, 39, 0.55);
+}
+
+#pg-deactivate-feedback-dialog .pg-deactivation-feedback-header {
+    display: flex;
+    flex: 0 0 auto;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.875rem 1.25rem;
+    border-bottom: 1px solid #dcdcde;
+}
+
+#pg-deactivate-feedback-dialog h2 {
+    margin: 0;
+    font-size: 1.25rem;
+    line-height: 1.25;
+}
+
+#pg-deactivate-feedback-dialog .pg-deactivation-feedback-close {
+    display: grid;
+    flex: 0 0 auto;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    padding: 0;
+    border: 0;
     border-radius: 4px;
-    outline: 0;
+    background: transparent;
+    color: #50575e;
     cursor: pointer;
-    padding: 10px;
 }
 
-.pmagic .pg-deactivate-feedback-dialog-input-wrapper .pginput {
-    width: 100%;
-    float: left;
-    margin: 15px;
+#pg-deactivate-feedback-dialog .pg-deactivation-feedback-close:hover {
+    background: #f0f0f1;
+    color: #1d2327;
 }
 
-.pmagic .pg-modal-wrap.pg-deactivate-feedback {
-    width: 50%;
-    left: 30%;
-    min-height: 505px;
+#pg-deactivate-feedback-dialog .pg-deactivation-feedback-close:focus-visible {
+    outline: 2px solid var(--pg-feedback-accent);
+    outline-offset: 1px;
 }
 
-.pmagic .pg-modal-footer {
-    border-top: 2px solid #fafafa;
+#pg-deactivate-feedback-dialog .pg-deactivation-feedback-body {
+    min-height: 0;
+    overflow: auto;
+    padding: 1rem 1.25rem;
 }
 
-.pmagic .pg-deactivate-feedback .pg-ajax-loader {
-    text-align: center;
-    margin: 10px auto;
+#pg-deactivate-feedback-dialog fieldset {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
 }
 
-.pmagic .pg-deactivate-feedback span.pg-feedback-emoji {
-    float: left;
-    padding-right: 10px;
+#pg-deactivate-feedback-dialog legend {
+    margin-bottom: 0.5rem;
+    padding: 0;
+    font-weight: 600;
 }
 
+#pg-deactivate-feedback-dialog .pg-deactivation-reasons {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.5rem;
+}
+
+@media screen and (max-width: 340px) {
+    #pg-deactivate-feedback-dialog .pg-deactivation-reasons {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+#pg-deactivate-feedback-dialog .pg-deactivation-reason {
+    display: flex;
+    align-items: center;
+    gap: 0.4375rem;
+    min-height: 2.5rem;
+    box-sizing: border-box;
+    padding: 0.375rem 0.625rem;
+    border: 1px solid #c3c4c7;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#pg-deactivate-feedback-dialog .pg-deactivation-reason:hover,
+#pg-deactivate-feedback-dialog .pg-deactivation-reason:focus-within,
+#pg-deactivate-feedback-dialog .pg-deactivation-reason:has(input:checked) {
+    border-color: var(--pg-feedback-accent);
+    background: #f0f8f4;
+}
+
+#pg-deactivate-feedback-dialog .pg-deactivation-reason input {
+    flex: 0 0 auto;
+    width: 1rem;
+    min-width: 1rem;
+    height: 1rem;
+    margin: 0;
+}
+
+#pg-deactivate-feedback-dialog .pg-deactivation-reason span {
+    overflow-wrap: anywhere;
+}
+
+#pg-deactivate-feedback-dialog .pg-deactivation-reason input:checked {
+    border-color: var(--pg-feedback-accent);
+    background: var(--pg-feedback-accent);
+}
+
+#pg-deactivate-feedback-dialog .pg-deactivation-reason input:checked::before {
+    width: 0.5rem;
+    height: 0.5rem;
+    margin: auto;
+}
+
+#pg-deactivate-feedback-dialog .pg-deactivation-feedback-comment {
+    margin-top: 0.875rem;
+    padding: 0.625rem 0.75rem;
+    border-radius: 6px;
+    background: #f4f6f5;
+}
+
+#pg-deactivate-feedback-dialog .pg-deactivation-feedback-comment label {
+    display: block;
+    margin-bottom: 0.375rem;
+    font-weight: 600;
+}
+
+#pg-deactivate-feedback-comment {
+    box-sizing: border-box;
+    margin: 0;
+    resize: vertical;
+}
+
+#pg-deactivate-feedback-dialog .pg-deactivation-feedback-footer {
+    flex: 0 0 auto;
+    padding: 0.75rem 1.25rem;
+    border-top: 1px solid #dcdcde;
+}
+
+#pg-deactivate-feedback-dialog .pg-deactivation-feedback-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+
+#pg-deactivate-feedback-dialog .pg-deactivation-feedback-actions .button {
+    max-width: 100%;
+    min-height: 2.5rem;
+    padding: 0.4375rem 0.625rem;
+    line-height: 1.35;
+    white-space: normal;
+}
+
+@media screen and (max-width: 480px) {
+    #pg-deactivate-feedback-dialog .pg-deactivation-feedback-actions {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+    }
+}
+
+#pg-deactivate-feedback-disclosure {
+    margin: 0 0 0.625rem;
+    color: #50575e;
+    font-size: 0.75rem;
+    overflow-wrap: anywhere;
+}
 
 /*extension Page*/
 
@@ -5550,108 +5690,6 @@ button.pg_pr_action:focus{
     padding: 0px;
 }
 
-/*-- Offers ---*/
-
-.uimagic .pg-offers {
-
-    min-height: 200px;
-}
-
-.uimagic .pg-offers.pg-result-dispalyed {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: nowrap;
-    justify-content: center;
-    align-items: flex-start;
-    align-content: center;
-}
-
-.uimagic .pg-loader-wrap {
-    width: 100%;
-    height: 100%;
-    position: fixed;
-    z-index: 9999;
-    background-color: rgb(0 0 0 / 42%);
-    top: 0px;
-    left: 0px;
-}
-
-.uimagic .pg-loader-wrap .pg-loader {
-    border: 10px solid rgb(255 255 255);
-    border-radius: 50%;
-    border-top: 10px solid #0DB14B;
-    width: 110px;
-    height: 110px;
-    position: absolute;
-    left: 50%;
-    right: 0;
-    top: 50%;
-    margin-left: -60px;
-    margin-top: -60px;
-    bottom: 0;
-    -webkit-animation: pg-loader-spin 2s linear infinite;
-    -o-animation: pg-loader-spin 2s linear infinite;
-    animation: pg-loader-spin 2s linear infinite;
-}
-
-@keyframes pg-loader-spin {
-  0% {
-    transform: rotate(0deg);
-  }
-  100% {
-    transform: rotate(360deg);
-  }
-}
-
-
-.uimagic .pg-offer-results .pg-offer {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: nowrap;
-    justify-content: space-between;
-    align-items: center;
-    align-content: center;
-}
-
-.uimagic .pg-offer-results .pg-offer {
-    width: 98%;
-    float: left;
-    text-align: left;
-    background-color: #fbfbfb;
-    padding: 15px;
-    font-size: 12px;
-    border: 1px solid #f1f1f1;
-    margin-bottom: 20px;
-    box-shadow: 1px 1px 3px 0px #f9f9f9;
-}
-
-.uimagic .pg-offer-results .pg-offer .pg-buy-btn,
-.uimagic .pg-offer-button button{
-    color: #fff;
-    border-color: #0DB14B;
-    background: #0DB14B;
-    vertical-align: top;
-    transition: .2s;
-    outline: 0px;
-    border-radius: 3px;
-    padding: 6px 16px;
-    line-height: 18px;
-    border: 0px;
-
-}
-
-.pm-fetch-offers-modal-overlay {
-    z-index: 9999;
-    display: block;
-    width: 100%;
-    height: 100%;
-    position: fixed;
-    top: 0;
-    left: 0;
-    background: rgba(0, 0, 0, 0.7);
-}
-
-
 .pg-modal-box-main {
     position: fixed;
     width: 100%;
@@ -5791,15 +5829,6 @@ button.pg_pr_action:focus{
 }
 
 
-
-.pg-offer-results {
-    width: 100%;
-}
-
-.pg-offer-button {
-    width: 100%;
-    text-align: center;
-}
 
 .pm-section-delete-popup .modal-footer #cancel-delete{
     background-color: transparent;

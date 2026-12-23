@@ -1815,54 +1815,66 @@ function validate_instagram_url(val)
 		return true;
 	}
 }
-/*
-jQuery(function(){
-    jQuery('#the-list').find( '[data-slug="profilegrid-user-profiles-groups-and-communities"] span.deactivate a' ).on( 'click', function(event){
+jQuery( function( $ ) {
+	const dialog = document.getElementById( 'pg-deactivate-feedback-dialog' );
+	if ( ! dialog || typeof dialog.showModal !== 'function' ) {
+		return;
+	}
 
-       jQuery("#pg-deactivate-feedback-dialog-wrapper, .pg-modal-overlay ").show();
-       pgDeactivateLocation = jQuery(this).attr('href');
-        event.preventDefault();
-    });
+	const link = $( '#the-list tr[data-plugin]' ).filter( function() {
+		return this.getAttribute( 'data-plugin' ) === dialog.dataset.plugin;
+	} ).find( '.deactivate a' ).get( 0 );
+	if ( ! link ) {
+		return;
+	}
 
-    jQuery ("#pg-deactivate-feedback-dialog-wrapper .pg-modal-close, .pg-modal-overlay, #pg-feedback-cancel-btn").on( 'click',  function(){
+	const form = $( dialog ).find( 'form' );
+	let submitting = false;
+	const deactivate = function() {
+		window.location.assign( link.href );
+	};
 
-              jQuery("#pg-deactivate-feedback-dialog-wrapper, .pg-modal-overlay").hide();
+	$( link ).on( 'click', function( event ) {
+		if ( event.isDefaultPrevented() || event.which > 1 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey ) {
+			return;
+		}
 
-    });
-    jQuery("input[name='pg_feedback_key']").on( 'change', function(){
+		dialog.showModal();
+		event.preventDefault();
+	} );
 
-                       var pg_selectedVal= jQuery(this).val();
-                       var pg_reasonElement= jQuery("#pg_reason_" + pg_selectedVal);
-                       jQuery(".pg-deactivate-feedback-dialog-input-wrapper .pginput").hide();
-                       if(pg_reasonElement!==undefined)
-                       {
-                         pg_reasonElement.show();
-                       }
-                });
+	form.find( '[data-feedback-skip]' ).on( 'click', deactivate );
+	form.find( '[data-feedback-cancel]' ).on( 'click', function() {
+		dialog.close();
+	} );
+	$( dialog ).on( 'close', function() {
+		link.focus();
+	} ).on( 'cancel', function( event ) {
+		if ( submitting ) {
+			event.preventDefault();
+		}
+	} );
 
-    jQuery("#pg-feedback-btn").on( 'click', function(){
-                    var selectedVal= jQuery("input[name='pg_feedback_key']:checked").val();
-                    if(selectedVal===undefined){
-                        location.href= pgDeactivateLocation;
-                        return;
-                    }
+	form.on( 'submit', function( event ) {
+		event.preventDefault();
+		const submitter = event.originalEvent?.submitter;
+		if ( submitting || ! submitter || submitter.name !== 'consent' ) {
+			return;
+		}
 
-                    var pg_feedbackInput= jQuery("input[name='pg_reason_"+ selectedVal + "']");
-                     var data = {
-                        'action': 'pg_post_feedback',
-                        'feedback': jQuery("input[name='pg_feedback_key']:checked").val(),
-                        'msg': pg_feedbackInput.val()
-
-                    };
-                    jQuery(".pg-ajax-loader").show();
-                    jQuery.post(pm_ajax_object.ajax_url, data, function(response) {
-                         jQuery(".pg-ajax-loader").hide();
-                         location.href= pgDeactivateLocation;
-                    });
-                });
-});
-
-*/
+		const data = form.serializeArray();
+		data.push( { name: submitter.name, value: submitter.value } );
+		submitting = true;
+		form.find( 'button' ).prop( 'disabled', true );
+		form.find( '[data-feedback-sending]' ).prop( 'hidden', false );
+		$.ajax( {
+			url: this.getAttribute( 'action' ),
+			method: 'POST',
+			data: data,
+			timeout: 3000
+		} ).always( deactivate );
+	} );
+} );
 
 jQuery(
     function($) {
@@ -2274,26 +2286,6 @@ function pm_remove_attachment(obj,key,value)
     );
 }
 
-function pg_fetch_offers()
-{
-
-	  jQuery( '.pg-fetch_offers-spiner' ).show();
-	  var data = {action: 'pg_fetch_offers'};
-    jQuery.post(
-        pm_ajax_object.ajax_url,
-        data,
-        function(response) {
-			if (response) {
-				jQuery( '.pg-loader-wrap' ).hide();
-				jQuery( '.pg-offer-button' ).hide();
-				jQuery( '.pm-fetch-offers-popup' ).hide();
-				jQuery( '.pg-offers' ).addClass( 'pg-result-displayed' );
-				jQuery( '.pg-offer-results' ).html( response );
-			}
-		}
-    );
-}
-
 function pg_all_groups_popup(id)
 {
 	  event.preventDefault();
@@ -2334,18 +2326,6 @@ function pg_all_groups_popup(id)
                     );
                 }
 			);
-
-                jQuery( '.pg-offer-button button' ).on( 'click',
-                    function () {
-						jQuery( '.pg-modal-box-main' ).show();
-						jQuery( '.pg-modal-box-wrap' ).removeClass( 'pg-modal-box-out' );
-						jQuery( '.pg-modal-box-wrap' ).addClass( 'pg-modal-box-in' );
-
-						//jQuery('.pg-modal-box-overlay').removeClass('pg-modal-box-overlay-fade-in');
-						// jQuery('.pg-modal-box-overlay').addClass('pg-modal-box-overlay-fade-out');
-
-					}
-                );
 
                 jQuery( '.pg-modal-box-close, .pg-modal-box-overlay' ).on( 'click',
                     function () {

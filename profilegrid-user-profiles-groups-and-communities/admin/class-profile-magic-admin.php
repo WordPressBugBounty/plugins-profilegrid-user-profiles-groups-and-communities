@@ -22,6 +22,8 @@
 
 class Profile_Magic_Admin {
 
+	private const DEACTIVATION_FEEDBACK_EMAIL = 'feedback@profilegrid.co';
+
 	public function pg_remove_legacy_password_copies() {
 		if ( ! current_user_can( 'manage_options' ) || get_option( 'pg_password_meta_removed' ) ) {
 			return;
@@ -285,12 +287,8 @@ class Profile_Magic_Admin {
 		add_submenu_page( 'pm_manage_groups', __( 'Members', 'profilegrid-user-profiles-groups-and-communities' ), __( 'Members', 'profilegrid-user-profiles-groups-and-communities' ), 'manage_options', 'pm_user_manager', array( $this, 'pm_user_manager' ) );
 		add_submenu_page( 'pm_manage_groups', __( 'Requests', 'profilegrid-user-profiles-groups-and-communities' ), __( 'Requests', 'profilegrid-user-profiles-groups-and-communities' ), 'manage_options', 'pm_requests_manager', array( $this, 'pm_requests_manager' ) );
 		add_submenu_page( 'pm_manage_groups_hide', __( 'Profile View', 'profilegrid-user-profiles-groups-and-communities' ), __( 'Profile View', 'profilegrid-user-profiles-groups-and-communities' ), 'manage_options', 'pm_profile_view', array( $this, 'pm_profile_view' ) );
-		add_submenu_page( 'pm_manage_groups_hide', __( 'Edit User', 'profilegrid-user-profiles-groups-and-communities' ), __( 'Edit User', 'profilegrid-user-profiles-groups-and-communities' ), 'manage_options', 'pm_user_edit', array( $this, 'pm_user_edit' ) );
 		add_submenu_page( 'pm_manage_groups', __( 'Email Templates', 'profilegrid-user-profiles-groups-and-communities' ), __( 'Email Templates', 'profilegrid-user-profiles-groups-and-communities' ), 'manage_options', 'pm_email_templates', array( $this, 'pm_email_templates' ) );
 		add_submenu_page( 'pm_manage_groups_hide', __( 'Add Email Template', 'profilegrid-user-profiles-groups-and-communities' ), __( 'Add Email Template', 'profilegrid-user-profiles-groups-and-communities' ), 'manage_options', 'pm_add_email_template', array( $this, 'pm_add_email_template' ) );
-		add_submenu_page( 'pm_manage_groups_hide', __( 'Email Preview', 'profilegrid-user-profiles-groups-and-communities' ), __( 'Email Preview', 'profilegrid-user-profiles-groups-and-communities' ), 'manage_options', 'pm_email_preview', array( $this, 'pm_email_preview' ) );
-		add_submenu_page( 'pm_manage_groups_hide', __( 'Analytics', 'profilegrid-user-profiles-groups-and-communities' ), __( 'Analytics', 'profilegrid-user-profiles-groups-and-communities' ), 'manage_options', 'pm_analytics', array( $this, 'pm_analytics' ) );
-		add_submenu_page( 'pm_manage_groups_hide', __( 'Membership', 'profilegrid-user-profiles-groups-and-communities' ), __( 'Membership', 'profilegrid-user-profiles-groups-and-communities' ), 'manage_options', 'pm_membership', array( $this, 'pm_membership' ) );
 		add_submenu_page( 'pm_manage_groups_hide', __( 'Membership Payments', 'profilegrid-user-profiles-groups-and-communities' ), __( 'Payments', 'profilegrid-user-profiles-groups-and-communities' ), 'manage_options', 'pm_group_membership_payments', array( $this, 'pm_group_membership_payments' ) );
 		add_submenu_page( 'pm_manage_groups', __( 'Shortcodes', 'profilegrid-user-profiles-groups-and-communities' ), __( 'Shortcodes', 'profilegrid-user-profiles-groups-and-communities' ), 'manage_options', 'pm_shortcodes', array( $this, 'pm_shortcodes' ) );
                 add_submenu_page( 'pm_manage_groups', __( 'Global Settings', 'profilegrid-user-profiles-groups-and-communities' ), __( 'Global Settings', 'profilegrid-user-profiles-groups-and-communities' ), 'manage_options', 'pm_settings', array( $this, 'pm_settings' ) );
@@ -331,10 +329,6 @@ class Profile_Magic_Admin {
         {
             include 'partials/pg-license.php';
         }
-
-	public function pm_offers() {
-		include 'partials/pg-offers.php';
-	}
 
 	public function pm_group_membership_payments() {
 		if ( ! current_user_can( 'manage_options' ) ) {
@@ -608,51 +602,6 @@ class Profile_Magic_Admin {
 
 	}
 
-	public function pg_fetch_offers() {
-		 $url          = 'https://profilegrid.co/pg-offers.json';
-				 $html = wp_remote_get( $url );
-		$json          = json_decode( $html['body'] );
-		if ( ! empty( $json ) ) {
-			foreach ( $json as $offer ) {
-				?>
-					<div class="pg-offer">
-						<div class="pg-offer-wrap">
-					<?php if ( isset( $offer->title ) ) : ?>
-							<span class="pg-offer-title"><strong><?php echo wp_kses_post( $offer->title ); ?></strong></span>
-						<?php endif; ?>
-					 <?php if ( isset( $offer->offer ) ) : ?>
-						<span class="pg-offer-desc"><?php echo wp_kses_post( $offer->offer ); ?></span>
-						<?php endif; ?>
-					<?php if ( isset( $offer->code ) ) : ?>
-						<span class="pg-offer-code"><strong><?php echo wp_kses_post( $offer->code ); ?></strong></span>
-						<?php endif; ?>
-						</div>
-					<?php if ( isset( $offer->link ) ) : ?>
-                                        <div class="pg-buy-btn"><a href="<?php echo esc_url( $offer->link ); ?>">
-                                                <?php
-                                                if ( isset( $offer->link_title ) && ! empty( $offer->link_title ) ) {
-                                                        echo wp_kses_post( $offer->link_title );
-
-                                                } else {
-                                                        esc_html_e( 'Buy Now', 'profilegrid-user-profiles-groups-and-communities' );
-
-                                                }
-                                                ?>
-                                        </a>
-                                        </div>
-						<?php endif; ?>
-					</div>    
-					<?php
-			}
-		} else {
-			?>
-                            <div class="pg-no-offer"><?php esc_html_e( 'Sorry, no offers available right now.', 'profilegrid-user-profiles-groups-and-communities' ); ?></div>
-                            <?php
-		}
-
-		die;
-	}
-
 	public function pm_performance_options() {
 		include 'partials/performance-setting.php';
 	}
@@ -808,15 +757,6 @@ class Profile_Magic_Admin {
 	public function pm_email_templates() {
 		include 'partials/email-templates-list.php';
 				$this->pg_get_footer_banner();
-	}
-
-	public function pm_email_preview() {
-		include 'partials/email-preview.php';
-	}
-
-	public function pm_template_preview_button() {
-		echo '<a href="admin.php?page=pm_email_preview&TB_iframe=false&width=600&height=550inlineId=wpbody" class="thickbox" onClick="return preview()">Preview</a>';
-
 	}
 
 	public function pm_manage_groups() {
@@ -1724,147 +1664,105 @@ class Profile_Magic_Admin {
 		return $mime_types;
 	}
 
-	public function profile_magic_show_feedback_form() {
-		$currentScreen = get_current_screen();
-		if ( $currentScreen->id == 'plugins' ) {
-			$path = plugin_dir_url( __FILE__ );
-			?>
-				<div class="pmagic uimagic">
-				<div id="pg-deactivate-feedback-dialog-wrapper" class="pg-modal-view" style="display: none">
-					<div class="pg-modal-overlay" style="display: none"></div>
+	private function get_deactivatable_plugin_file() {
+		$plugin = plugin_basename( dirname( __DIR__ ) . '/profile-magic.php' );
 
-				   <div class="pg-modal-wrap pg-deactivate-feedback"> 
-					   <div class="pg-modal-titlebar">
-								   <div class="pg-modal-title"><?php esc_html_e( 'ProfileGrid Feedback', 'profilegrid-user-profiles-groups-and-communities' ); ?> </div>
-								   <div class="pg-modal-close">&times;</div>
-							   </div>
-
-					   <form id="pg-deactivate-feedback-dialog-form" method="post">
-						   <input type="hidden" name="action" value="pg_deactivate_feedback" />
-					   <div class="pg-modal-container">
-					<div class="uimrow">
-					<div id="pg-deactivate-feedback-dialog-form-caption"><?php esc_html_e( 'If you have a moment, please share why you are deactivating ProfileGrid:', 'profilegrid-user-profiles-groups-and-communities' ); ?></div>
-					<div id="pg-deactivate-feedback-dialog-form-body">
-						<div class="pg-deactivate-feedback-dialog-input-wrapper">
-							<input id="pg-deactivate-feedback-feature_not_available" class="pg-deactivate-feedback-dialog-input" type="radio" name="pg_feedback_key" value="feature_not_available">
-							<label for="pg-deactivate-feedback-feature_not_available" class="pg-deactivate-feedback-dialog-label"><span class="pg-feedback-emoji">&#x1f61e;</span><?php esc_html_e( "Doesn't have the feature I need", 'profilegrid-user-profiles-groups-and-communities' ); ?></label>
-														<div class="pginput" id="pg_reason_feature_not_available" style="display:none"><input class="pg-feedback-text" type="text" name="pg_reason_feature_not_available" placeholder="<?php esc_attr_e( 'Please let us know the missing feature...', 'profilegrid-user-profiles-groups-and-communities' ); ?>"></div>
-						</div>
-						<div class="pg-deactivate-feedback-dialog-input-wrapper">
-							<input id="pg-deactivate-feedback-feature_not_working" class="pg-deactivate-feedback-dialog-input" type="radio" name="pg_feedback_key" value="feature_not_working" >
-							<label for="pg-deactivate-feedback-feature_not_working" class="pg-deactivate-feedback-dialog-label"><span class="pg-feedback-emoji">&#x1f615;</span><?php esc_html_e( "One of the features didn't worked", 'profilegrid-user-profiles-groups-and-communities' ); ?></label>
-														<div class="pginput" id="pg_reason_feature_not_working" style="display:none"><input class="pg-feedback-text" type="text" name="pg_reason_feature_not_working" placeholder="<?php esc_attr_e( "Please let us know the feature, like 'emails notifications'", 'profilegrid-user-profiles-groups-and-communities' ); ?>"></div>
-						</div>
-						<div class="pg-deactivate-feedback-dialog-input-wrapper">
-							<input id="pg-deactivate-feedback-found_a_better_plugin" class="pg-deactivate-feedback-dialog-input" type="radio" name="pg_feedback_key" value="found_a_better_plugin" >
-							<label for="pg-deactivate-feedback-found_a_better_plugin" class="pg-deactivate-feedback-dialog-label"><span class="pg-feedback-emoji">&#x1f60a;</span><?php esc_html_e( 'Moved to a different plugin', 'profilegrid-user-profiles-groups-and-communities' ); ?></label>
-														<div class="pginput" id="pg_reason_found_a_better_plugin" style="display:none"><input class="pg-feedback-text" type="text" name="pg_reason_found_a_better_plugin" placeholder="<?php esc_attr_e( "Could you please share the plugin's name", 'profilegrid-user-profiles-groups-and-communities' ); ?>"></div>
-						</div>
-						<div class="pg-deactivate-feedback-dialog-input-wrapper">
-							<input id="pg-deactivate-feedback-plugin_broke_site" class="pg-deactivate-feedback-dialog-input" type="radio" name="pg_feedback_key" value="plugin_broke_site">
-							<label for="pg-deactivate-feedback-plugin_broke_site" class="pg-deactivate-feedback-dialog-label"><span class="pg-feedback-emoji">&#x1f621;</span><?php esc_html_e( 'The plugin broke my site', 'profilegrid-user-profiles-groups-and-communities' ); ?></label>
-						</div>
-						<div class="pg-deactivate-feedback-dialog-input-wrapper">
-							<input id="pg-deactivate-feedback-plugin_stopped_working" class="pg-deactivate-feedback-dialog-input" type="radio" name="pg_feedback_key" value="plugin_stopped_working">
-							<label for="pg-deactivate-feedback-plugin_stopped_working" class="pg-deactivate-feedback-dialog-label"><span class="pg-feedback-emoji">&#x1f620;</span><?php esc_html_e( 'The plugin suddenly stopped working', 'profilegrid-user-profiles-groups-and-communities' ); ?></label>
-						</div>
-						<div class="pg-deactivate-feedback-dialog-input-wrapper">
-							<input id="pg-deactivate-feedback-temporary_deactivation" class="pg-deactivate-feedback-dialog-input" type="radio" name="pg_feedback_key" value="temporary_deactivation">
-							<label for="pg-deactivate-feedback-temporary_deactivation" class="pg-deactivate-feedback-dialog-label"><span class="pg-feedback-emoji">&#x1f60a;</span><?php esc_html_e( "It's a temporary deactivation", 'profilegrid-user-profiles-groups-and-communities' ); ?></label>
-						</div>
-
-						<div class="pg-deactivate-feedback-dialog-input-wrapper">
-							<input id="pg-deactivate-feedback-other" class="pg-deactivate-feedback-dialog-input" type="radio" name="pg_feedback_key" value="other">
-							<label for="pg-deactivate-feedback-other" class="pg-deactivate-feedback-dialog-label"><span class="pg-feedback-emoji">&#x1f610;</span><?php esc_html_e( 'Other', 'profilegrid-user-profiles-groups-and-communities' ); ?></label>
-							<div class="pginput" id="pg_reason_other"  style="display:none"><input class="pg-feedback-text" type="text" name="pg_reason_other" placeholder="<?php esc_attr_e( 'Please share the reason', 'profilegrid-user-profiles-groups-and-communities' ); ?>"></div>
-						</div>
-					</div>
-
-				</div>
-					   </div>
-
-							  <div class="pg-ajax-loader" style="display:none">
-								  <i class="fa fa-spinner fa-pulse fa-3x fa-fw"></i>
-									<span class=""><?php esc_html_e( 'Loading...', 'profilegrid-user-profiles-groups-and-communities' ); ?></span>
-									</div>
-
-						   <div class="pg-modal-footer uimrow">
-									<input type="button" id="pg-feedback-btn" value="<?php esc_attr_e( 'Submit & Deactivate', 'profilegrid-user-profiles-groups-and-communities' ); ?>"/>
-									<input type="button" id="pg-feedback-cancel-btn" value="<?php esc_attr_e( 'Cancel', 'profilegrid-user-profiles-groups-and-communities' ); ?>"/>
-									</div>
-												   <?php wp_nonce_field( 'pm_feedback_form' ); ?>
-
-					   </form>
-				   </div>
-
-
-	</div>
-				</div>
-				<?php
+		if ( is_network_admin() || is_plugin_active_for_network( $plugin ) || ! is_plugin_active( $plugin ) || ! current_user_can( 'deactivate_plugin', $plugin ) ) {
+			return '';
 		}
+
+		return $plugin;
+	}
+
+	private function get_deactivation_feedback_reasons() {
+		return array(
+			'feature_not_available'    => __( 'A feature is missing', 'profilegrid-user-profiles-groups-and-communities' ),
+			'feature_not_working'      => __( 'A feature isn’t working', 'profilegrid-user-profiles-groups-and-communities' ),
+			'found_a_better_plugin'    => __( 'I found another plugin', 'profilegrid-user-profiles-groups-and-communities' ),
+			'plugin_broke_site'        => __( 'It broke my site', 'profilegrid-user-profiles-groups-and-communities' ),
+			'plugin_stopped_working'   => __( 'It stopped working', 'profilegrid-user-profiles-groups-and-communities' ),
+			'temporary_deactivation'   => __( 'This is temporary', 'profilegrid-user-profiles-groups-and-communities' ),
+			'other'                    => __( 'Something else', 'profilegrid-user-profiles-groups-and-communities' ),
+		);
+	}
+
+	public function profile_magic_show_feedback_form() {
+		$plugin = $this->get_deactivatable_plugin_file();
+		if ( '' === $plugin ) {
+			return;
+		}
+		?>
+		<dialog id="pg-deactivate-feedback-dialog" aria-labelledby="pg-deactivate-feedback-title" aria-describedby="pg-deactivate-feedback-disclosure" data-plugin="<?php echo esc_attr( $plugin ); ?>">
+			<form action="<?php echo esc_url( admin_url( 'admin-ajax.php' ) ); ?>" method="post">
+				<input type="hidden" name="action" value="pg_post_feedback">
+				<?php wp_nonce_field( 'pg_deactivation_feedback', '_ajax_nonce', false ); ?>
+				<header class="pg-deactivation-feedback-header">
+					<h2 id="pg-deactivate-feedback-title"><?php esc_html_e( 'Deactivating ProfileGrid?', 'profilegrid-user-profiles-groups-and-communities' ); ?></h2>
+					<button type="button" class="pg-deactivation-feedback-close" data-feedback-cancel aria-label="<?php esc_attr_e( 'Cancel deactivation', 'profilegrid-user-profiles-groups-and-communities' ); ?>">
+						<span class="dashicons dashicons-no-alt" aria-hidden="true"></span>
+					</button>
+				</header>
+				<div class="pg-deactivation-feedback-body">
+					<fieldset>
+						<legend><?php esc_html_e( 'What’s your main reason?', 'profilegrid-user-profiles-groups-and-communities' ); ?></legend>
+						<div class="pg-deactivation-reasons">
+							<?php foreach ( $this->get_deactivation_feedback_reasons() as $reason => $label ) : ?>
+								<label class="pg-deactivation-reason">
+									<input type="radio" name="feedback" value="<?php echo esc_attr( $reason ); ?>" required>
+									<span><?php echo esc_html( $label ); ?></span>
+								</label>
+							<?php endforeach; ?>
+						</div>
+					</fieldset>
+					<div class="pg-deactivation-feedback-comment">
+						<label for="pg-deactivate-feedback-comment"><?php esc_html_e( 'Anything else? (optional)', 'profilegrid-user-profiles-groups-and-communities' ); ?></label>
+						<textarea id="pg-deactivate-feedback-comment" name="msg" rows="2" class="large-text"></textarea>
+					</div>
+				</div>
+				<footer class="pg-deactivation-feedback-footer">
+					<p id="pg-deactivate-feedback-disclosure">
+						<?php
+						/* translators: %s: feedback email address. */
+						printf( esc_html__( 'Sends your reason and comment to %s. Mail headers may identify your site and sender.', 'profilegrid-user-profiles-groups-and-communities' ), esc_html( self::DEACTIVATION_FEEDBACK_EMAIL ) );
+						?>
+					</p>
+					<div class="pg-deactivation-feedback-actions">
+						<button type="button" class="button" data-feedback-skip autofocus><?php esc_html_e( 'Skip and deactivate', 'profilegrid-user-profiles-groups-and-communities' ); ?></button>
+						<button type="submit" name="consent" value="1" class="button button-primary"><?php esc_html_e( 'Send feedback and deactivate', 'profilegrid-user-profiles-groups-and-communities' ); ?></button>
+					</div>
+					<p role="status" data-feedback-sending hidden><?php esc_html_e( 'Sending feedback…', 'profilegrid-user-profiles-groups-and-communities' ); ?></p>
+				</footer>
+			</form>
+		</dialog>
+		<?php
 	}
 
 	public function pg_post_feedback() {
-			$retrieved_nonce      = filter_input( INPUT_POST, '_wpnonce' );
-                        $msg      = filter_input( INPUT_POST, 'msg' );
-                        $feedback = filter_input( INPUT_POST, 'feedback' );
-		if ( ! wp_verify_nonce( $retrieved_nonce, 'pm_feedback_form' ) ) {
-			die( esc_html__( 'Failed security check', 'profilegrid-user-profiles-groups-and-communities' ) );
+		$nonce = filter_input( INPUT_POST, '_ajax_nonce' );
+		if ( '' === $this->get_deactivatable_plugin_file() || ! is_string( $nonce ) || ! wp_verify_nonce( $nonce, 'pg_deactivation_feedback' ) ) {
+			wp_send_json_error( null, 403 );
 		}
 
-		if ( isset( $msg ) ) {
-					$msg = sanitize_text_field( $msg );
-		} else {
-                    $msg = '';
+		$reasons  = $this->get_deactivation_feedback_reasons();
+		$feedback = filter_input( INPUT_POST, 'feedback' );
+		$consent  = filter_input( INPUT_POST, 'consent' );
+		if ( '1' !== $consent || ! is_string( $feedback ) || ! isset( $reasons[ $feedback ] ) ) {
+			wp_send_json_error( null, 400 );
 		}
-		if ( isset( $feedback ) ) {
-			$feedback = sanitize_text_field( $feedback );
-		} else {
-                    $feedback = '';
+
+		$comment = filter_input( INPUT_POST, 'msg' );
+		$comment = is_string( $comment ) ? sanitize_textarea_field( $comment ) : '';
+		$message = $reasons[ $feedback ];
+		if ( '' !== $comment ) {
+			$message .= "\n\n" . $comment;
 		}
-		$message            = '';
-		$pmrequests         = new PM_request();
-		$from_email_address = $pmrequests->profile_magic_get_from_email();
-		switch ( $feedback ) {
-			case 'feature_not_available':
-				$body = 'Feature not available: ';
-				break;
-			case 'feature_not_working':
-				$body = 'Feature not working: ';
-				break;
-			case 'found_a_better_plugin':
-				$body = 'Found a better plugin: ';
-				break;
-			case 'plugin_broke_site':
-				$body = 'Plugin broke my site.';
-				break;
-			case 'plugin_stopped_working':
-				$body = 'Plugin stopped working';
-				break;
-			case 'temporary_deactivation':
-				$body = "It's a temporary deactivation";
-				break;
-			case 'upgrade':
-				$body = 'Upgrading to premium ';
-				break;
-			case 'other':
-				$body = 'Other: ';
-				break;
-			default:
-				return;
+
+		$sent = wp_mail( self::DEACTIVATION_FEEDBACK_EMAIL, 'ProfileGrid deactivation feedback', $message, array( 'Content-Type: text/plain' ) );
+		if ( ! $sent ) {
+			wp_send_json_error( null, 502 );
 		}
-		if ( ! empty( $feedback ) ) {
-			$message .= $body . "\n\r";
-			if ( ! empty( $msg ) ) {
-				$message .= $msg . "\n\r";
-			}
-			$message .= "\n\r ProfileGrid Version - " . PROGRID_PLUGIN_VERSION;
-			$headers  = "MIME-Version: 1.0\r\n";
-			$headers .= "Content-type:text/html;charset=UTF-8\r\n";
-			$headers .= 'From:' . $from_email_address . "\r\n";
-			wp_mail( 'feedback@profilegrid.co', 'PG Feedback', $message, $headers );
-			die;
-		}
+
+		wp_send_json_success();
 	}
 
 	public function pg_frontend_group_short_code() {

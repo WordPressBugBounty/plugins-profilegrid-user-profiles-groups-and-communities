@@ -58,7 +58,19 @@ $pmrequests = new PM_request();
     </a> 
     </div>
     
-    <div class="uimrow"> 
+    <div class="uimrow">
+    <a href="admin.php?page=pg_rest_api">
+      <div class="pm_setting_image">
+        <img src="<?php echo esc_url( $path . 'images/pg-web-api-icon.png' ); ?>" class="options" alt="">
+      </div>
+      <div class="pm-setting-heading">
+        <span class="pm-setting-icon-title"><?php esc_html_e( 'REST API', 'profilegrid-user-profiles-groups-and-communities' ); ?></span>
+        <span class="pm-setting-description"><?php esc_html_e( 'Configure read-only group access for integrations.', 'profilegrid-user-profiles-groups-and-communities' ); ?></span>
+      </div>
+    </a>
+    </div>
+
+    <div class="uimrow">
     <a href="admin.php?page=pm_user_settings">
       <div class="pm_setting_image"> 
       	<img src="<?php echo esc_url( $path . 'images/usersettings.png' ); ?>" class="options" alt="options"> 

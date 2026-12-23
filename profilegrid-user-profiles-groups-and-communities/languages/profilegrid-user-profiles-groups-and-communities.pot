@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: ProfileGrid Pot v3.0.0\n"
 "Report-Msgid-Bugs-To: Metagauss "
 "<support@metagauss.com>\n"
-"POT-Creation-Date: 2026-11-12 17:00+0530\n"
+"POT-Creation-Date: 2026-12-21 17:07+0530\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Metagauss <support@metagauss."
 "com>\n"
@@ -33,8 +33,8 @@ msgstr ""
 #: admin/class-profile-magic-access-options.php:53
 #: admin/class-profile-magic-access-options.php:54
 #: admin/class-profile-magic-access-options.php:55
-#: admin/class-profile-magic-admin.php:278
-#: admin/class-profile-magic-admin.php:2721
+#: admin/class-profile-magic-admin.php:280
+#: admin/class-profile-magic-admin.php:2619
 #: admin/partials/pm_extensions.php:46
 #: admin/partials/pm_extensions.php:68
 #: admin/partials/pm_extensions.php:93
@@ -127,14 +127,14 @@ msgstr ""
 msgid "Only group managers can view this page."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:209
+#: admin/class-profile-magic-admin.php:211
 #: includes/class-profile-magic-functions.php:38
 #: public/class-profile-magic-public.php:142
 #: public/class-profile-magic-public.php:273
 msgid "Please enter a valid e-mail address."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:210
+#: admin/class-profile-magic-admin.php:212
 #: includes/class-profile-magic-functions.php:39
 #: includes/class-profile-magic-functions.php:43
 #: includes/class-profile-magic-functions.php:44
@@ -145,13 +145,13 @@ msgstr ""
 msgid "Please enter a valid number."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:212
+#: admin/class-profile-magic-admin.php:214
 #: public/class-profile-magic-public.php:145
 #: public/class-profile-magic-public.php:276
 msgid "This is a required field."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:213
+#: admin/class-profile-magic-admin.php:215
 #: includes/class-profile-magic-functions.php:42
 #: includes/class-profile-magic-request.php:301
 #: includes/class-profile-magic-request.php:345
@@ -162,7 +162,7 @@ msgstr ""
 msgid "This file type is not allowed."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:214
+#: admin/class-profile-magic-admin.php:216
 #: includes/class-profile-magic-functions.php:36
 #: public/class-profile-magic-public.php:148
 #: public/class-profile-magic-public.php:279
@@ -171,7 +171,7 @@ msgid ""
 "long."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:215
+#: admin/class-profile-magic-admin.php:217
 #: includes/class-profile-magic-functions.php:37
 #: includes/class-profile-magic-request.php:562
 #: public/class-profile-magic-public.php:149
@@ -179,79 +179,79 @@ msgstr ""
 msgid "Password and confirm password do not match."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:216
+#: admin/class-profile-magic-admin.php:218
 #: includes/class-profile-magic-request.php:544
 #: includes/class-profile-magic-request.php:678
 msgid "Sorry, username already exist."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:217
+#: admin/class-profile-magic-admin.php:219
 msgid "Sorry, email already exist."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:218
+#: admin/class-profile-magic-admin.php:220
 msgid "Please enter a valid facebook url."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:219
+#: admin/class-profile-magic-admin.php:221
 msgid "Please enter a valid x url."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:220
+#: admin/class-profile-magic-admin.php:222
 msgid "Please enter a valid google+ url."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:221
+#: admin/class-profile-magic-admin.php:223
 msgid "Please enter a valid linkedin url."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:222
+#: admin/class-profile-magic-admin.php:224
 msgid "Please enter a valid youtube url."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:223
+#: admin/class-profile-magic-admin.php:225
 #: public/class-profile-magic-public.php:166
 #: public/class-profile-magic-public.php:297
 msgid "Please enter a valid Mixcloud url."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:224
+#: admin/class-profile-magic-admin.php:226
 #: public/class-profile-magic-public.php:167
 #: public/class-profile-magic-public.php:298
 msgid "Please enter a valid SoundCloud url."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:225
+#: admin/class-profile-magic-admin.php:227
 msgid "Please enter a valid instagram url."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:226
+#: admin/class-profile-magic-admin.php:228
 msgid "Select at least one field."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:227
+#: admin/class-profile-magic-admin.php:229
 msgid "Seperator field can not be empty."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:228
+#: admin/class-profile-magic-admin.php:230
 msgid "Choose Image"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:229
+#: admin/class-profile-magic-admin.php:231
 msgid "This is not a valid image"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:230
+#: admin/class-profile-magic-admin.php:232
 msgid "Please enter a valid group name."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:231
+#: admin/class-profile-magic-admin.php:233
 msgid ""
 "You must define a Group Manager first, before "
 "making a Group closed."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:232
+#: admin/class-profile-magic-admin.php:234
 #: admin/partials/add-field.php:569
 #: admin/partials/add-field.php:581
 #: admin/partials/add-field.php:591
@@ -272,32 +272,32 @@ msgstr ""
 msgid "Delete"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:233
+#: admin/class-profile-magic-admin.php:235
 msgid "Success"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:234
+#: admin/class-profile-magic-admin.php:236
 msgid "Failure"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:235
+#: admin/class-profile-magic-admin.php:237
 msgid "please select a group"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:236
+#: admin/class-profile-magic-admin.php:238
 msgid ""
 "Sorry, no user with this username in this group."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:237
+#: admin/class-profile-magic-admin.php:239
 msgid "Select a Multiple Fields."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:238
+#: admin/class-profile-magic-admin.php:240
 msgid "Sorry, there are no fields like this here."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:240
+#: admin/class-profile-magic-admin.php:242
 msgid ""
 "You are changing the group of this user. All data "
 "associated with profile fields of old group will "
@@ -306,15 +306,15 @@ msgid ""
 "you wish to continue?"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:262
+#: admin/class-profile-magic-admin.php:264
 #, php-format
 msgid ""
 "Image size exceeds the maximum limit. Maximum "
 "allowed image size is %1$d byte."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:264
 #: admin/class-profile-magic-admin.php:266
+#: admin/class-profile-magic-admin.php:268
 #: includes/class-profile-magic-request.php:291
 #: includes/class-profile-magic-request.php:627
 #, php-format
@@ -323,17 +323,17 @@ msgid ""
 "%1$d by %2$d pixels."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:279
+#: admin/class-profile-magic-admin.php:281
 #: admin/partials/shortcode.php:2050
 #: admin/partials/user-manager.php:413
 #: admin/partials/user-manager.php:478
 #: admin/partials/user-manager.php:551
 #: blocks/index.js:2131
-#: includes/class-profile-magic-request.php:6467
+#: includes/class-profile-magic-request.php:6550
 msgid "Groups"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:280
+#: admin/class-profile-magic-admin.php:282
 #: admin/partials/add-group-tabview.php:628
 #: admin/partials/add-group.php:212
 #: admin/partials/manage-groups.php:104
@@ -342,293 +342,276 @@ msgstr ""
 msgid "New Group"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:281
+#: admin/class-profile-magic-admin.php:283
 msgid "Profile Fields"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:282
+#: admin/class-profile-magic-admin.php:284
 #: admin/partials/add-field.php:142
 #: admin/partials/manage-fields.php:369
 msgid "New Field"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:283
+#: admin/class-profile-magic-admin.php:285
 #: admin/partials/add-section.php:93
 #: admin/partials/manage-fields.php:366
 msgid "New Section"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:284
+#: admin/class-profile-magic-admin.php:286
 #: admin/partials/global-settings.php:43
 #: admin/partials/pm-settings.php:32
 msgid "Profile Templates"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:285
+#: admin/class-profile-magic-admin.php:287
 #: admin/partials/elements-visibility-setting.php:569
 #: admin/partials/elements-visibility-setting.php:635
 #: admin/partials/user-manager.php:192
-#: includes/class-profile-magic-request.php:6840
+#: includes/class-profile-magic-request.php:6923
 #: public/partials/themes/default/group-tpl.php:112
 #: public/partials/themes/default/group-tpl.php:152
 msgid "Members"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:286
+#: admin/class-profile-magic-admin.php:288
 msgid "Requests"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:287
+#: admin/class-profile-magic-admin.php:289
 msgid "Profile View"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:288
-msgid "Edit User"
-msgstr ""
-
-#: admin/class-profile-magic-admin.php:289
+#: admin/class-profile-magic-admin.php:290
 #: admin/partials/email-templates-list.php:51
 msgid "Email Templates"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:290
+#: admin/class-profile-magic-admin.php:291
 msgid "Add Email Template"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:291
-msgid "Email Preview"
-msgstr ""
-
 #: admin/class-profile-magic-admin.php:292
-msgid "Analytics"
-msgstr ""
-
-#: admin/class-profile-magic-admin.php:293
-#: admin/partials/add-group-tabview.php:527
-msgid "Membership"
-msgstr ""
-
-#: admin/class-profile-magic-admin.php:294
-#: admin/class-profile-magic-admin.php:418
+#: admin/class-profile-magic-admin.php:412
 msgid "Membership Payments"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:294
-#: admin/partials/global-settings.php:241
+#: admin/class-profile-magic-admin.php:292
+#: admin/partials/global-settings.php:253
 #: admin/partials/payment-settings.php:55
 msgid "Payments"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:295
+#: admin/class-profile-magic-admin.php:293
 msgid "Shortcodes"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:296
+#: admin/class-profile-magic-admin.php:294
 #: admin/partials/pm-settings.php:10
 msgid "Global Settings"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:297
+#: admin/class-profile-magic-admin.php:295
 msgid "General Settings"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:298
+#: admin/class-profile-magic-admin.php:296
 msgid "Anti Spam Settings"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:299
+#: admin/class-profile-magic-admin.php:297
 msgid "User Accounts Settings"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:300
+#: admin/class-profile-magic-admin.php:298
 msgid "Email Settings"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:301
+#: admin/class-profile-magic-admin.php:299
 #: admin/partials/thirdparty-settings.php:33
 msgid "Third Party Integrations"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:302
+#: admin/class-profile-magic-admin.php:300
 msgid "Payments Settings"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:303
-#: admin/partials/global-settings.php:92
+#: admin/class-profile-magic-admin.php:301
+#: admin/partials/global-settings.php:104
 #: admin/partials/pm-settings.php:81
 #: admin/partials/pm-tools.php:10
 msgid "Tools"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:304
+#: admin/class-profile-magic-admin.php:302
 #: admin/partials/pm-export-users.php:22
 #: admin/partials/pm-tools.php:20
 msgid "Export Users"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:305
+#: admin/class-profile-magic-admin.php:303
 #: admin/partials/pm-import-users.php:14
 #: admin/partials/pm-tools.php:32
 msgid "Import Users"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:306
+#: admin/class-profile-magic-admin.php:304
 #: admin/partials/blog-settings.php:72
 msgid "Blog Settings"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:307
+#: admin/class-profile-magic-admin.php:305
 msgid "Message Settings"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:308
+#: admin/class-profile-magic-admin.php:306
 msgid "Friends Settings"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:309
+#: admin/class-profile-magic-admin.php:307
 msgid "Upload Settings"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:310
+#: admin/class-profile-magic-admin.php:308
 msgid "SEO Settings"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:311
+#: admin/class-profile-magic-admin.php:309
 #: admin/partials/export-options.php:20
 msgid "Export Options"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:312
+#: admin/class-profile-magic-admin.php:310
 #: admin/partials/import-options.php:13
 msgid "Import Options"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:313
+#: admin/class-profile-magic-admin.php:311
 #: admin/partials/content-restrictions.php:9
-#: admin/partials/global-settings.php:162
+#: admin/partials/global-settings.php:174
 #: admin/partials/pm-settings.php:151
 msgid "Content Restrictions"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:314
+#: admin/class-profile-magic-admin.php:312
 msgid "Woocommerce Extension"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:315
+#: admin/class-profile-magic-admin.php:313
 msgid "Advanced Woocommerce Extension"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:316
+#: admin/class-profile-magic-admin.php:314
 msgid "RegistrationMagic Integrations"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:317
-#: admin/partials/global-settings.php:184
+#: admin/class-profile-magic-admin.php:315
+#: admin/partials/global-settings.php:196
 #: admin/partials/pm-settings.php:223
 msgid "Profile Notifications"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:318
+#: admin/class-profile-magic-admin.php:316
 msgid "Woocommerce Wishlist Extension"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:319
+#: admin/class-profile-magic-admin.php:317
 #: admin/partials/profile-tab-setting.php:46
 msgid "Profile Tabs Settings"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:320
+#: admin/class-profile-magic-admin.php:318
 msgid "Private Profile Settings"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:321
+#: admin/class-profile-magic-admin.php:319
 msgid "Elements Visibility Settings"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:322
+#: admin/class-profile-magic-admin.php:320
 msgid "Performance Settings"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:323
+#: admin/class-profile-magic-admin.php:321
 msgid "Activation Wizard"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:324
+#: admin/class-profile-magic-admin.php:322
 msgid "All Users Listing Settings"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:325
+#: admin/class-profile-magic-admin.php:323
 #: admin/partials/pg-license.php:34
 msgid "License Settings"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:419
+#: admin/class-profile-magic-admin.php:413
 #: admin/partials/pm-tools.php:77
 #: public/class-profile-magic-public.php:179
 #: public/class-profile-magic-public.php:310
 msgid "Back"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:425
+#: admin/class-profile-magic-admin.php:419
 msgid "Filter by status"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:427
+#: admin/class-profile-magic-admin.php:421
 msgid "All Statuses"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:433
+#: admin/class-profile-magic-admin.php:427
 msgid "Filter by processor"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:435
+#: admin/class-profile-magic-admin.php:429
 msgid "All Processors"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:441
+#: admin/class-profile-magic-admin.php:435
 msgid "Filter by group"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:443
+#: admin/class-profile-magic-admin.php:437
 #: admin/partials/shortcode.php:234
 #: blocks/index.js:245
 #: includes/class-profile-magic-activator.php:538
 msgid "All Groups"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:451
+#: admin/class-profile-magic-admin.php:445
 msgid "Filter by user"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:452
+#: admin/class-profile-magic-admin.php:446
 msgid "Search user..."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:454
+#: admin/class-profile-magic-admin.php:448
 #: admin/partials/pm-membership-requests.php:184
 #: admin/partials/user-manager.php:334
 msgid "Filter"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:479
+#: admin/class-profile-magic-admin.php:473
 #: includes/class-profile-magic-dbhandler.php:586
 #: includes/class-profile-magic-dbhandler.php:613
 #: public/class-profile-magic-public.php:4400
 msgid "&laquo;"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:480
+#: admin/class-profile-magic-admin.php:474
 #: includes/class-profile-magic-dbhandler.php:587
 #: includes/class-profile-magic-dbhandler.php:614
 #: public/class-profile-magic-public.php:4401
 msgid "&raquo;"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:494
+#: admin/class-profile-magic-admin.php:488
 msgid "Member"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:495
+#: admin/class-profile-magic-admin.php:489
 #: admin/partials/elements-visibility-setting.php:624
 #: admin/partials/pm-import-users.php:64
 #: admin/partials/pm-membership-requests.php:223
@@ -637,97 +620,87 @@ msgstr ""
 msgid "Group"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:496
+#: admin/class-profile-magic-admin.php:490
 #: public/class-profile-magic-public.php:4412
 msgid "Amount"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:497
+#: admin/class-profile-magic-admin.php:491
 #: public/class-profile-magic-public.php:4413
 msgid "Gateway"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:498
+#: admin/class-profile-magic-admin.php:492
 #: admin/partials/user-manager.php:423
 #: admin/partials/user-manager.php:561
-#: includes/class-profile-magic-request.php:4392
+#: includes/class-profile-magic-request.php:4475
 #: public/class-profile-magic-public.php:4414
 msgid "Status"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:499
+#: admin/class-profile-magic-admin.php:493
 #: admin/partials/add-field.php:244
 #: admin/partials/manage-fields.php:177
 #: public/class-profile-magic-public.php:4415
 msgid "Date"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:505
+#: admin/class-profile-magic-admin.php:499
 msgid "No payments found."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:510
+#: admin/class-profile-magic-admin.php:504
 #, php-format
 msgid "User #%d"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:511
+#: admin/class-profile-magic-admin.php:505
 #: public/class-profile-magic-public.php:4427
 #, php-format
 msgid "Group #%d"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:583
+#: admin/class-profile-magic-admin.php:577
 #: public/class-profile-magic-public.php:4501
 #: public/class-profile-magic-public.php:4505
 msgid "N/A"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:637
-#: admin/partials/pm_extensions.php:34
-#: admin/partials/pm_extensions.php:1165
-msgid "Buy Now"
-msgstr ""
-
-#: admin/class-profile-magic-admin.php:649
-msgid "Sorry, no offers available right now."
-msgstr ""
-
-#: admin/class-profile-magic-admin.php:928
+#: admin/class-profile-magic-admin.php:868
 msgid "Using The Events Calendar?"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:928
+#: admin/class-profile-magic-admin.php:868
 msgid "Need an event plugin alternative?"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:929
+#: admin/class-profile-magic-admin.php:869
 msgid ""
 "See how EventPrime handles events, registration, "
 "and paid event workflows inside WordPress."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:929
+#: admin/class-profile-magic-admin.php:869
 msgid ""
 "Explore EventPrime for WordPress-native event "
 "management and paid event workflows."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:930
+#: admin/class-profile-magic-admin.php:870
 msgid "Discover Why Users Switch to EventPrime"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:930
+#: admin/class-profile-magic-admin.php:870
 msgid "Explore EventPrime"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1065
-#: admin/class-profile-magic-admin.php:1106
-#: admin/class-profile-magic-admin.php:1665
-#: admin/class-profile-magic-admin.php:2632
-#: admin/class-profile-magic-admin.php:2666
-#: admin/class-profile-magic-admin.php:2739
-#: admin/class-profile-magic-admin.php:2769
+#: admin/class-profile-magic-admin.php:1005
+#: admin/class-profile-magic-admin.php:1046
+#: admin/class-profile-magic-admin.php:1605
+#: admin/class-profile-magic-admin.php:2530
+#: admin/class-profile-magic-admin.php:2564
+#: admin/class-profile-magic-admin.php:2637
+#: admin/class-profile-magic-admin.php:2667
 #: admin/partials/pm-membership-requests.php:20
 #: public/class-profile-magic-public.php:2899
 #: public/class-profile-magic-public.php:2910
@@ -757,21 +730,20 @@ msgstr ""
 msgid "Unauthorized"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1069
-#: admin/class-profile-magic-admin.php:1099
-#: admin/class-profile-magic-admin.php:1110
-#: admin/class-profile-magic-admin.php:1133
-#: admin/class-profile-magic-admin.php:1670
-#: admin/class-profile-magic-admin.php:1812
-#: admin/class-profile-magic-admin.php:2008
-#: admin/class-profile-magic-admin.php:2100
-#: admin/class-profile-magic-admin.php:2304
-#: admin/class-profile-magic-admin.php:2458
-#: admin/class-profile-magic-admin.php:2616
+#: admin/class-profile-magic-admin.php:1009
+#: admin/class-profile-magic-admin.php:1039
+#: admin/class-profile-magic-admin.php:1050
+#: admin/class-profile-magic-admin.php:1073
+#: admin/class-profile-magic-admin.php:1610
+#: admin/class-profile-magic-admin.php:1906
+#: admin/class-profile-magic-admin.php:1998
+#: admin/class-profile-magic-admin.php:2202
+#: admin/class-profile-magic-admin.php:2356
+#: admin/class-profile-magic-admin.php:2514
+#: admin/class-profile-magic-admin.php:2539
+#: admin/class-profile-magic-admin.php:2560
 #: admin/class-profile-magic-admin.php:2641
-#: admin/class-profile-magic-admin.php:2662
-#: admin/class-profile-magic-admin.php:2743
-#: admin/class-profile-magic-admin.php:2774
+#: admin/class-profile-magic-admin.php:2672
 #: admin/partials/add-field.php:49
 #: admin/partials/add-group-tabview.php:60
 #: admin/partials/add-group.php:41
@@ -849,25 +821,25 @@ msgstr ""
 msgid "Failed security check"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1173
+#: admin/class-profile-magic-admin.php:1113
 #: admin/partials/add-field.php:184
 msgid "Select A Field"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1174
+#: admin/class-profile-magic-admin.php:1114
 msgid "Common Fields"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1175
+#: admin/class-profile-magic-admin.php:1115
 #: includes/class-profile-magic-export-import.php:413
 msgid "User Name"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1176
+#: admin/class-profile-magic-admin.php:1116
 msgid "User Password"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1177
+#: admin/class-profile-magic-admin.php:1117
 #: admin/partials/pm-membership-requests.php:220
 #: admin/partials/pm-membership-requests.php:286
 #: admin/partials/shortcode.php:4295
@@ -877,7 +849,7 @@ msgstr ""
 msgid "Display Name"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1178
+#: admin/class-profile-magic-admin.php:1118
 #: admin/partials/add-field.php:250
 #: admin/partials/manage-fields.php:184
 #: admin/partials/shortcode.php:4111
@@ -886,38 +858,38 @@ msgstr ""
 msgid "Email"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1194
+#: admin/class-profile-magic-admin.php:1134
 msgid "Other Fields"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1195
+#: admin/class-profile-magic-admin.php:1135
 #: admin/partials/shortcode.php:4917
 msgid "Post Name"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1196
+#: admin/class-profile-magic-admin.php:1136
 msgid "Review Post Link"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1197
+#: admin/class-profile-magic-admin.php:1137
 #: admin/partials/shortcode.php:5041
 msgid "Post Link"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1198
+#: admin/class-profile-magic-admin.php:1138
 msgid "User Group Name"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1220
-#: admin/class-profile-magic-admin.php:1228
+#: admin/class-profile-magic-admin.php:1160
+#: admin/class-profile-magic-admin.php:1168
 #, php-format
 msgid ""
 "File Restrictions: Please make sure your image "
 "size fits within %1$d by %2$d pixels."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1223
-#: admin/class-profile-magic-admin.php:1231
+#: admin/class-profile-magic-admin.php:1163
+#: admin/class-profile-magic-admin.php:1171
 #, php-format
 msgid ""
 "File Restrictions: Please make sure your image "
@@ -925,19 +897,19 @@ msgid ""
 "exceeds total size of %3$d bytes."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1317
+#: admin/class-profile-magic-admin.php:1257
 msgid "Profile Picture"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1324
-#: admin/class-profile-magic-admin.php:1363
+#: admin/class-profile-magic-admin.php:1264
+#: admin/class-profile-magic-admin.php:1303
 #: admin/partials/user-settings.php:282
 #: admin/partials/user-settings.php:307
 msgid "Upload Image"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1346
-#: admin/class-profile-magic-admin.php:1380
+#: admin/class-profile-magic-admin.php:1286
+#: admin/class-profile-magic-admin.php:1320
 #: admin/partials/user-settings.php:291
 #: admin/partials/user-settings.php:317
 #: includes/class-profile-magic-custom-fields.php:757
@@ -948,7 +920,7 @@ msgstr ""
 #: includes/class-profile-magic-html-generator.php:1674
 #: includes/class-profile-magic-request.php:1089
 #: includes/class-profile-magic-request.php:1117
-#: includes/class-profile-magic-request.php:4744
+#: includes/class-profile-magic-request.php:4827
 #: public/partials/profile-magic-my-friends.php:14
 #: public/partials/themes/default/edit-group-member-tpl.php:4
 #: public/partials/themes/default/edit-group-tpl.php:94
@@ -971,51 +943,51 @@ msgstr ""
 msgid "Remove"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1356
+#: admin/class-profile-magic-admin.php:1296
 msgid "Cover Image"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1392
+#: admin/class-profile-magic-admin.php:1332
 #: public/partials/themes/default/privacy-settings-tpl.php:11
 msgid "Profile Privacy"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1396
+#: admin/class-profile-magic-admin.php:1336
 #: public/partials/themes/default/privacy-settings-tpl.php:15
 msgid "Everyone"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1397
+#: admin/class-profile-magic-admin.php:1337
 #: admin/partials/shortcode.php:2307
 #: blocks/index.js:1152
-#: includes/class-profile-magic-request.php:6491
+#: includes/class-profile-magic-request.php:6574
 #: public/class-profile-magic-public.php:1986
 #: public/partials/themes/default/privacy-settings-tpl.php:16
 msgid "Friends"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1398
+#: admin/class-profile-magic-admin.php:1338
 #: public/partials/themes/default/privacy-settings-tpl.php:17
 msgid "Group Members"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1399
+#: admin/class-profile-magic-admin.php:1339
 msgid "Friends &amp; Group Members"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1400
+#: admin/class-profile-magic-admin.php:1340
 #: public/partials/themes/default/privacy-settings-tpl.php:19
 msgid "Only Me"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1412
+#: admin/class-profile-magic-admin.php:1352
 #: public/partials/themes/default/privacy-settings-tpl.php:29
 msgid ""
 "Hide My Profile From Groups, Directories and "
 "Search Results"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1418
+#: admin/class-profile-magic-admin.php:1358
 #: admin/partials/email-settings.php:386
 #: includes/class-profile-magic-html-generator.php:1363
 #: includes/class-profile-magic-html-generator.php:1754
@@ -1028,7 +1000,7 @@ msgstr ""
 msgid "No"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1422
+#: admin/class-profile-magic-admin.php:1362
 #: admin/partials/email-settings.php:385
 #: includes/class-profile-magic-html-generator.php:415
 #: includes/class-profile-magic-html-generator.php:1362
@@ -1039,191 +1011,113 @@ msgstr ""
 #: includes/class-profile-magic-html-generator.php:2402
 #: includes/class-profile-magic-html-generator.php:2547
 #: includes/class-profile-magic-request.php:979
-#: includes/class-profile-magic-request.php:7064
+#: includes/class-profile-magic-request.php:7147
 #: public/class-profile-magic-public.php:6586
 #: public/partials/themes/default/privacy-settings-tpl.php:39
 msgid "Yes"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1438
+#: admin/class-profile-magic-admin.php:1378
 msgid "User Group(s)"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1455
+#: admin/class-profile-magic-admin.php:1395
 msgid ""
 "Press ctrl or ⌘ (in Mac) while clicking to assign "
 "multiple ProfileGrid Groups"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1622
+#: admin/class-profile-magic-admin.php:1562
 msgid "You have successfully activated the user."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1626
+#: admin/class-profile-magic-admin.php:1566
 msgid ""
 "Failed to update user information. Can not "
 "activate user"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1707
+#: admin/class-profile-magic-admin.php:1647
 msgid ""
 "Your configuration file was successfully imported "
 "and included settings have been applied."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1713
+#: admin/class-profile-magic-admin.php:1653
 msgid ""
 "Select a JSON file earlier exported from "
 "ProfileGrid."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1738
-msgid "ProfileGrid Feedback"
+#: admin/class-profile-magic-admin.php:1679
+msgid "A feature is missing"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1746
+#: admin/class-profile-magic-admin.php:1680
+msgid "A feature isn’t working"
+msgstr ""
+
+#: admin/class-profile-magic-admin.php:1681
+msgid "I found another plugin"
+msgstr ""
+
+#: admin/class-profile-magic-admin.php:1682
+msgid "It broke my site"
+msgstr ""
+
+#: admin/class-profile-magic-admin.php:1683
+msgid "It stopped working"
+msgstr ""
+
+#: admin/class-profile-magic-admin.php:1684
+msgid "This is temporary"
+msgstr ""
+
+#: admin/class-profile-magic-admin.php:1685
+msgid "Something else"
+msgstr ""
+
+#: admin/class-profile-magic-admin.php:1700
+msgid "Deactivating ProfileGrid?"
+msgstr ""
+
+#: admin/class-profile-magic-admin.php:1701
+msgid "Cancel deactivation"
+msgstr ""
+
+#: admin/class-profile-magic-admin.php:1707
+msgid "What’s your main reason?"
+msgstr ""
+
+#: admin/class-profile-magic-admin.php:1718
+msgid "Anything else? (optional)"
+msgstr ""
+
+#: admin/class-profile-magic-admin.php:1726
+#, php-format
 msgid ""
-"If you have a moment, please share why you are "
-"deactivating ProfileGrid:"
+"Sends your reason and comment to %s. Mail headers "
+"may identify your site and sender."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1750
-msgid "Doesn't have the feature I need"
+#: admin/class-profile-magic-admin.php:1730
+msgid "Skip and deactivate"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1751
-msgid "Please let us know the missing feature..."
+#: admin/class-profile-magic-admin.php:1731
+msgid "Send feedback and deactivate"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1755
-msgid "One of the features didn't worked"
+#: admin/class-profile-magic-admin.php:1733
+msgid "Sending feedback…"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1756
-msgid ""
-"Please let us know the feature, like 'emails "
-"notifications'"
-msgstr ""
-
-#: admin/class-profile-magic-admin.php:1760
-msgid "Moved to a different plugin"
-msgstr ""
-
-#: admin/class-profile-magic-admin.php:1761
-msgid "Could you please share the plugin's name"
-msgstr ""
-
-#: admin/class-profile-magic-admin.php:1765
-msgid "The plugin broke my site"
-msgstr ""
-
-#: admin/class-profile-magic-admin.php:1769
-msgid "The plugin suddenly stopped working"
-msgstr ""
-
-#: admin/class-profile-magic-admin.php:1773
-msgid "It's a temporary deactivation"
-msgstr ""
-
-#: admin/class-profile-magic-admin.php:1778
-msgid "Other"
-msgstr ""
-
-#: admin/class-profile-magic-admin.php:1779
-msgid "Please share the reason"
-msgstr ""
-
-#: admin/class-profile-magic-admin.php:1788
-msgid "Loading..."
-msgstr ""
-
-#: admin/class-profile-magic-admin.php:1792
-msgid "Submit & Deactivate"
-msgstr ""
-
-#: admin/class-profile-magic-admin.php:1793
-#: admin/partials/add-field.php:1721
-#: admin/partials/add-group-tabview.php:1993
-#: admin/partials/add-group.php:1204
-#: admin/partials/add-section.php:151
-#: admin/partials/blog-settings.php:304
-#: admin/partials/content-restrictions.php:26
-#: admin/partials/elements-visibility-setting.php:789
-#: admin/partials/email-settings.php:457
-#: admin/partials/email-template.php:122
-#: admin/partials/export-options.php:35
-#: admin/partials/friends-settings.php:181
-#: admin/partials/general-settings.php:600
-#: admin/partials/import-options.php:35
-#: admin/partials/manage-fields.php:518
-#: admin/partials/message-settings.php:130
-#: admin/partials/payment-settings.php:177
-#: admin/partials/performance-setting.php:64
-#: admin/partials/pm-export-users.php:69
-#: admin/partials/pm-import-users.php:98
-#: admin/partials/pm-users-listing-setting.php:198
-#: admin/partials/private-profile-setting.php:93
-#: admin/partials/profile-notification-settings.php:59
-#: admin/partials/profile-tab-setting.php:107
-#: admin/partials/rmagic_settings.php:296
-#: admin/partials/security-settings.php:319
-#: admin/partials/seo-settings.php:60
-#: admin/partials/theme-setting.php:65
-#: admin/partials/thirdparty-settings.php:88
-#: admin/partials/upload-settings.php:94
-#: admin/partials/user-manager.php:269
-#: admin/partials/user-settings.php:327
-#: admin/partials/woocommerce-advanced-extension.php:32
-#: admin/partials/woocommerce-extension.php:32
-#: admin/partials/woocommerce-wishlist-extension.php:32
-#: includes/class-profile-magic-friends-integration.php:328
-#: includes/class-profile-magic-html-generator.php:761
-#: includes/class-profile-magic-html-generator.php:911
-#: includes/class-profile-magic-html-generator.php:953
-#: includes/class-profile-magic-html-generator.php:1060
-#: includes/class-profile-magic-html-generator.php:1196
-#: includes/class-profile-magic-html-generator.php:1328
-#: includes/class-profile-magic-html-generator.php:1511
-#: includes/class-profile-magic-html-generator.php:1685
-#: includes/class-profile-magic-html-generator.php:1988
-#: includes/class-profile-magic-html-generator.php:2080
-#: includes/class-profile-magic-html-generator.php:2144
-#: includes/class-profile-magic-html-generator.php:2243
-#: includes/class-profile-magic-html-generator.php:2310
-#: includes/class-profile-magic-html-generator.php:2352
-#: includes/class-profile-magic-html-generator.php:2611
-#: includes/class-profile-magic-html-generator.php:2676
-#: includes/class-profile-magic-html-generator.php:2740
-#: includes/class-profile-magic-html-generator.php:2778
-#: public/class-profile-magic-public.php:4003
-#: public/partials/profile-magic-friend-sent-request.php:13
-#: public/partials/themes/default/edit-profile-shortcode-tpl.php:38
-#: public/partials/themes/default/edit-profile-tpl.php:37
-#: public/partials/themes/default/profile-tpl.php:149
-#: public/partials/themes/default/profile-tpl.php:210
-#: public/partials/themes/profile_1/profile-tpl.php:120
-#: public/partials/themes/profile_1/profile-tpl.php:181
-#: public/partials/themes/profile_2/profile-tpl.php:140
-#: public/partials/themes/profile_2/profile-tpl.php:201
-#: public/partials/themes/profile_3/profile-tpl.php:142
-#: public/partials/themes/profile_3/profile-tpl.php:203
-#: public/partials/themes/profile_4/profile-tpl.php:170
-#: public/partials/themes/profile_4/profile-tpl.php:231
-#: public/partials/themes/profile_5/profile-tpl.php:154
-#: public/partials/themes/profile_5/profile-tpl.php:215
-#: public/partials/themes/profile_6/profile-tpl.php:149
-#: public/partials/themes/profile_6/profile-tpl.php:210
-#: public/partials/themes/profile_7/profile-tpl.php:148
-#: public/partials/themes/profile_7/profile-tpl.php:209
-msgid "Cancel"
-msgstr ""
-
-#: admin/class-profile-magic-admin.php:1876
+#: admin/class-profile-magic-admin.php:1774
 msgid "Group Creation Form"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1879
-#: admin/partials/global-settings.php:419
+#: admin/class-profile-magic-admin.php:1777
+#: admin/partials/global-settings.php:431
 #: admin/partials/pm_extensions.php:231
 #: includes/class-profile-magic-extensions.php:108
 msgid ""
@@ -1232,12 +1126,12 @@ msgid ""
 "regular ProfileGrid groups."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1891
+#: admin/class-profile-magic-admin.php:1789
 msgid "Generate User Map"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1894
-#: admin/partials/global-settings.php:400
+#: admin/class-profile-magic-admin.php:1792
+#: admin/partials/global-settings.php:412
 #: admin/partials/pm_extensions.php:208
 #: includes/class-profile-magic-extensions.php:94
 msgid ""
@@ -1246,35 +1140,35 @@ msgid ""
 "location data from registration form."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1906
+#: admin/class-profile-magic-admin.php:1804
 msgid "Wall Post Submission Form"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1909
+#: admin/class-profile-magic-admin.php:1807
 msgid ""
 "Allows group members to write and submit posts to "
 "their group wall. Users can also upload and "
 "attach images to their wall posts."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1934
+#: admin/class-profile-magic-admin.php:1832
 #: admin/partials/manage-groups.php:387
 msgid "Customize ProfileGrid"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1937
+#: admin/class-profile-magic-admin.php:1835
 #: admin/partials/manage-groups.php:390
 msgid ""
 "Have our team build the exact feature that you "
 "need."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1942
-#: admin/class-profile-magic-admin.php:2724
+#: admin/class-profile-magic-admin.php:1840
+#: admin/class-profile-magic-admin.php:2622
 msgid "Get Help Now"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1976
+#: admin/class-profile-magic-admin.php:1874
 msgid ""
 "If you are testing multiple user profile plugins "
 "for WordPress, there's a chance that one or more "
@@ -1284,7 +1178,7 @@ msgid ""
 "profile image upload feature not working."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1997
+#: admin/class-profile-magic-admin.php:1895
 msgid ""
 "Do you want even more comprehensive WooCommerce "
 "integration with your user profiles and user "
@@ -1292,11 +1186,11 @@ msgid ""
 "ProfileGrid."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:1997
+#: admin/class-profile-magic-admin.php:1895
 msgid "Learn more"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:2120
+#: admin/class-profile-magic-admin.php:2018
 #: admin/partials/email-templates-list.php:27
 msgid ""
 "One or more email templates you are trying to "
@@ -1305,7 +1199,7 @@ msgid ""
 "to delete."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:2122
+#: admin/class-profile-magic-admin.php:2020
 msgid ""
 "The Email Template you are trying to delete is "
 "being used for notifications by 1 or more user "
@@ -1313,46 +1207,46 @@ msgid ""
 "associated groups before deleting."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:2332
+#: admin/class-profile-magic-admin.php:2230
 msgid "Individual User Group"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:2340
+#: admin/class-profile-magic-admin.php:2238
 msgid "Individual User Profile"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:2390
-#: admin/class-profile-magic-admin.php:2445
+#: admin/class-profile-magic-admin.php:2288
+#: admin/class-profile-magic-admin.php:2343
 msgid "Select All"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:2393
-#: admin/class-profile-magic-admin.php:2448
+#: admin/class-profile-magic-admin.php:2291
+#: admin/class-profile-magic-admin.php:2346
 msgid "Add to Menu"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:2584
+#: admin/class-profile-magic-admin.php:2482
 msgid ""
 "You can define the slugs for posts created "
 "through ProfileGrid’s native user blogs system "
 "and Group Wall extension."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:2701
+#: admin/class-profile-magic-admin.php:2599
 msgid "members"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:2717
+#: admin/class-profile-magic-admin.php:2615
 msgid "Build a custom extension"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:2720
+#: admin/class-profile-magic-admin.php:2618
 msgid ""
 "Have our team build a custom extension for you to "
 "meet your specific needs."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:2721
+#: admin/class-profile-magic-admin.php:2619
 #: admin/partials/pm_extensions.php:68
 #: admin/partials/pm_extensions.php:93
 #: admin/partials/pm_extensions.php:116
@@ -1403,14 +1297,14 @@ msgstr ""
 msgid "By"
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:2762
-#: admin/class-profile-magic-admin.php:2791
+#: admin/class-profile-magic-admin.php:2660
+#: admin/class-profile-magic-admin.php:2689
 msgid ""
 "Security check failed. Please refresh the page "
 "and try again later."
 msgstr ""
 
-#: admin/class-profile-magic-admin.php:2824
+#: admin/class-profile-magic-admin.php:2722
 msgid "Upgrade Now"
 msgstr ""
 
@@ -1581,8 +1475,8 @@ msgstr ""
 #: admin/partials/user-manager.php:376
 #: admin/partials/user-manager.php:516
 #: admin/partials/user-profile.php:125
-#: includes/class-profile-magic-request.php:4712
-#: includes/class-profile-magic-request.php:5555
+#: includes/class-profile-magic-request.php:4795
+#: includes/class-profile-magic-request.php:5638
 #: public/partials/themes/default/my-account-tpl.php:21
 msgid "First Name"
 msgstr ""
@@ -1594,8 +1488,8 @@ msgstr ""
 #: admin/partials/user-manager.php:387
 #: admin/partials/user-manager.php:525
 #: admin/partials/user-profile.php:129
-#: includes/class-profile-magic-request.php:4713
-#: includes/class-profile-magic-request.php:5556
+#: includes/class-profile-magic-request.php:4796
+#: includes/class-profile-magic-request.php:5639
 #: public/partials/themes/default/my-account-tpl.php:34
 msgid "Last Name"
 msgstr ""
@@ -2468,6 +2362,82 @@ msgid ""
 "Membership → Group Registration Form."
 msgstr ""
 
+#: admin/partials/add-field.php:1721
+#: admin/partials/add-group-tabview.php:1993
+#: admin/partials/add-group.php:1204
+#: admin/partials/add-section.php:151
+#: admin/partials/blog-settings.php:304
+#: admin/partials/content-restrictions.php:26
+#: admin/partials/elements-visibility-setting.php:789
+#: admin/partials/email-settings.php:457
+#: admin/partials/email-template.php:122
+#: admin/partials/export-options.php:35
+#: admin/partials/friends-settings.php:181
+#: admin/partials/general-settings.php:600
+#: admin/partials/import-options.php:35
+#: admin/partials/manage-fields.php:518
+#: admin/partials/message-settings.php:130
+#: admin/partials/payment-settings.php:177
+#: admin/partials/performance-setting.php:64
+#: admin/partials/pm-export-users.php:69
+#: admin/partials/pm-import-users.php:98
+#: admin/partials/pm-users-listing-setting.php:198
+#: admin/partials/private-profile-setting.php:93
+#: admin/partials/profile-notification-settings.php:59
+#: admin/partials/profile-tab-setting.php:107
+#: admin/partials/rmagic_settings.php:296
+#: admin/partials/security-settings.php:319
+#: admin/partials/seo-settings.php:60
+#: admin/partials/theme-setting.php:65
+#: admin/partials/thirdparty-settings.php:88
+#: admin/partials/upload-settings.php:94
+#: admin/partials/user-manager.php:269
+#: admin/partials/user-settings.php:327
+#: admin/partials/woocommerce-advanced-extension.php:32
+#: admin/partials/woocommerce-extension.php:32
+#: admin/partials/woocommerce-wishlist-extension.php:32
+#: includes/class-profile-magic-friends-integration.php:328
+#: includes/class-profile-magic-html-generator.php:761
+#: includes/class-profile-magic-html-generator.php:911
+#: includes/class-profile-magic-html-generator.php:953
+#: includes/class-profile-magic-html-generator.php:1060
+#: includes/class-profile-magic-html-generator.php:1196
+#: includes/class-profile-magic-html-generator.php:1328
+#: includes/class-profile-magic-html-generator.php:1511
+#: includes/class-profile-magic-html-generator.php:1685
+#: includes/class-profile-magic-html-generator.php:1988
+#: includes/class-profile-magic-html-generator.php:2080
+#: includes/class-profile-magic-html-generator.php:2144
+#: includes/class-profile-magic-html-generator.php:2243
+#: includes/class-profile-magic-html-generator.php:2310
+#: includes/class-profile-magic-html-generator.php:2352
+#: includes/class-profile-magic-html-generator.php:2611
+#: includes/class-profile-magic-html-generator.php:2676
+#: includes/class-profile-magic-html-generator.php:2740
+#: includes/class-profile-magic-html-generator.php:2778
+#: public/class-profile-magic-public.php:4003
+#: public/partials/profile-magic-friend-sent-request.php:13
+#: public/partials/themes/default/edit-profile-shortcode-tpl.php:38
+#: public/partials/themes/default/edit-profile-tpl.php:37
+#: public/partials/themes/default/profile-tpl.php:149
+#: public/partials/themes/default/profile-tpl.php:210
+#: public/partials/themes/profile_1/profile-tpl.php:120
+#: public/partials/themes/profile_1/profile-tpl.php:181
+#: public/partials/themes/profile_2/profile-tpl.php:140
+#: public/partials/themes/profile_2/profile-tpl.php:201
+#: public/partials/themes/profile_3/profile-tpl.php:142
+#: public/partials/themes/profile_3/profile-tpl.php:203
+#: public/partials/themes/profile_4/profile-tpl.php:170
+#: public/partials/themes/profile_4/profile-tpl.php:231
+#: public/partials/themes/profile_5/profile-tpl.php:154
+#: public/partials/themes/profile_5/profile-tpl.php:215
+#: public/partials/themes/profile_6/profile-tpl.php:149
+#: public/partials/themes/profile_6/profile-tpl.php:210
+#: public/partials/themes/profile_7/profile-tpl.php:148
+#: public/partials/themes/profile_7/profile-tpl.php:209
+msgid "Cancel"
+msgstr ""
+
 #: admin/partials/add-field.php:1727
 #: admin/partials/add-group-tabview.php:1998
 #: admin/partials/add-group.php:1209
@@ -2514,6 +2484,10 @@ msgstr ""
 
 #: admin/partials/add-group-tabview.php:521
 msgid "Basics"
+msgstr ""
+
+#: admin/partials/add-group-tabview.php:527
+msgid "Membership"
 msgstr ""
 
 #: admin/partials/add-group-tabview.php:533
@@ -3339,7 +3313,7 @@ msgid "Fetch Posts From"
 msgstr ""
 
 #: admin/partials/blog-settings.php:106
-#: admin/partials/global-settings.php:103
+#: admin/partials/global-settings.php:115
 #: admin/partials/pm-settings.php:92
 #: admin/partials/shortcode.php:501
 #: blocks/index.js:535
@@ -3529,7 +3503,7 @@ msgid ""
 msgstr ""
 
 #: admin/partials/elements-visibility-setting.php:181
-#: admin/partials/global-settings.php:220
+#: admin/partials/global-settings.php:232
 #: admin/partials/pm-settings.php:259
 msgid "Elements Visibility"
 msgstr ""
@@ -3702,12 +3676,12 @@ msgstr ""
 #: admin/partials/manage-groups.php:226
 #: admin/partials/shortcode.php:2433
 #: blocks/index.js:1449
-#: includes/class-profile-magic-request.php:6497
+#: includes/class-profile-magic-request.php:6580
 msgid "Settings"
 msgstr ""
 
 #: admin/partials/elements-visibility-setting.php:646
-#: includes/class-profile-magic-request.php:6473
+#: includes/class-profile-magic-request.php:6556
 msgid "Blog"
 msgstr ""
 
@@ -4030,7 +4004,7 @@ msgstr ""
 
 #: admin/partials/email-template.php:58
 #: includes/class-profile-magic-html-generator.php:1168
-#: includes/class-profile-magic-request.php:4391
+#: includes/class-profile-magic-request.php:4474
 #: public/partials/themes/default/add-blog-tpl.php:9
 msgid "Title"
 msgstr ""
@@ -4101,8 +4075,8 @@ msgstr ""
 #: admin/partials/email-templates-list.php:101
 #: admin/partials/manage-fields.php:453
 #: admin/partials/user-profile.php:102
-#: includes/class-profile-magic-request.php:4468
-#: includes/class-profile-magic-request.php:6793
+#: includes/class-profile-magic-request.php:4551
+#: includes/class-profile-magic-request.php:6876
 #: public/partials/themes/default/group-tpl.php:71
 msgid "Edit"
 msgstr ""
@@ -4655,172 +4629,183 @@ msgid "Spam Protection, Blacklists and more."
 msgstr ""
 
 #: admin/partials/global-settings.php:67
+#: admin/partials/rest-api-settings.php:16
+#: includes/class-profile-magic-rest-api.php:180
+msgid "REST API"
+msgstr ""
+
+#: admin/partials/global-settings.php:68
+msgid ""
+"Configure read-only group access for integrations."
+msgstr ""
+
+#: admin/partials/global-settings.php:79
 #: admin/partials/pm-settings.php:56
 #: admin/partials/user-settings.php:56
 msgid "User Accounts"
 msgstr ""
 
-#: admin/partials/global-settings.php:68
+#: admin/partials/global-settings.php:80
 #: admin/partials/pm-settings.php:57
 msgid "Activation link, Manual Approvals etc."
 msgstr ""
 
-#: admin/partials/global-settings.php:80
+#: admin/partials/global-settings.php:92
 #: admin/partials/pm-settings.php:69
 msgid "Email Notifications"
 msgstr ""
 
-#: admin/partials/global-settings.php:81
+#: admin/partials/global-settings.php:93
 #: admin/partials/pm-settings.php:70
 msgid ""
 "Admin Notifications, Multiple Email "
 "Notifications, From Email"
 msgstr ""
 
-#: admin/partials/global-settings.php:93
+#: admin/partials/global-settings.php:105
 #: admin/partials/pm-settings.php:82
 msgid "Import/ Export Options"
 msgstr ""
 
-#: admin/partials/global-settings.php:104
+#: admin/partials/global-settings.php:116
 #: admin/partials/pm-settings.php:93
 msgid "Default post status, privacy settings etc."
 msgstr ""
 
-#: admin/partials/global-settings.php:115
+#: admin/partials/global-settings.php:127
 #: admin/partials/pm-settings.php:104
 msgid "Private Messaging"
 msgstr ""
 
-#: admin/partials/global-settings.php:116
+#: admin/partials/global-settings.php:128
 #: admin/partials/pm-settings.php:105
 msgid "Turn Private Messaging on/ off"
 msgstr ""
 
-#: admin/partials/global-settings.php:126
+#: admin/partials/global-settings.php:138
 #: admin/partials/pm-settings.php:115
 msgid "Friends System"
 msgstr ""
 
-#: admin/partials/global-settings.php:127
+#: admin/partials/global-settings.php:139
 #: admin/partials/pm-settings.php:116
 msgid "Turn Friends System on or off and more"
 msgstr ""
 
-#: admin/partials/global-settings.php:138
+#: admin/partials/global-settings.php:150
 #: admin/partials/pm-settings.php:127
 #: admin/partials/upload-settings.php:29
 msgid "Uploads"
 msgstr ""
 
-#: admin/partials/global-settings.php:139
+#: admin/partials/global-settings.php:151
 #: admin/partials/pm-settings.php:128
 msgid "Image widths, sizes, quality etc."
 msgstr ""
 
-#: admin/partials/global-settings.php:150
+#: admin/partials/global-settings.php:162
 #: admin/partials/pm-settings.php:139
 #: admin/partials/seo-settings.php:29
 msgid "SEO"
 msgstr ""
 
-#: admin/partials/global-settings.php:151
+#: admin/partials/global-settings.php:163
 #: admin/partials/pm-settings.php:140
 msgid "All SEO related options."
 msgstr ""
 
-#: admin/partials/global-settings.php:163
+#: admin/partials/global-settings.php:175
 #: admin/partials/pm-settings.php:152
 msgid "How to restrict content for members."
 msgstr ""
 
-#: admin/partials/global-settings.php:173
+#: admin/partials/global-settings.php:185
 #: admin/partials/pm-settings.php:211
 #: admin/partials/rmagic_banner_settings.php:27
 msgid "Registration Forms"
 msgstr ""
 
-#: admin/partials/global-settings.php:174
+#: admin/partials/global-settings.php:186
 #: admin/partials/pm-settings.php:212
 msgid "Configure RegistrationMagic Integration"
 msgstr ""
 
-#: admin/partials/global-settings.php:185
+#: admin/partials/global-settings.php:197
 #: admin/partials/pm-settings.php:224
 msgid "Enable/ Disable Live Profile Notifications"
 msgstr ""
 
-#: admin/partials/global-settings.php:196
+#: admin/partials/global-settings.php:208
 #: admin/partials/pm-settings.php:235
 msgid "Profile Tabs"
 msgstr ""
 
-#: admin/partials/global-settings.php:197
+#: admin/partials/global-settings.php:209
 #: admin/partials/pm-settings.php:236
 msgid "Enable/ Disable Profile Tabs"
 msgstr ""
 
-#: admin/partials/global-settings.php:208
+#: admin/partials/global-settings.php:220
 #: admin/partials/pm-settings.php:247
 #: admin/partials/private-profile-setting.php:37
 msgid "Private Profile"
 msgstr ""
 
-#: admin/partials/global-settings.php:209
+#: admin/partials/global-settings.php:221
 #: admin/partials/pm-settings.php:248
 msgid "Enable/ Disable Private Profile"
 msgstr ""
 
-#: admin/partials/global-settings.php:221
+#: admin/partials/global-settings.php:233
 #: admin/partials/pm-settings.php:260
 msgid "Enable/ Disable Elements Visibility"
 msgstr ""
 
-#: admin/partials/global-settings.php:232
+#: admin/partials/global-settings.php:244
 msgid "User Directory"
 msgstr ""
 
-#: admin/partials/global-settings.php:233
+#: admin/partials/global-settings.php:245
 msgid "Options for publishing user lists."
 msgstr ""
 
-#: admin/partials/global-settings.php:243
+#: admin/partials/global-settings.php:255
 msgid ""
 "Currency, Symbol Position, Checkout Page etc."
 msgstr ""
 
-#: admin/partials/global-settings.php:261
+#: admin/partials/global-settings.php:273
 msgid "Extensions Settings"
 msgstr ""
 
-#: admin/partials/global-settings.php:304
+#: admin/partials/global-settings.php:316
 #: admin/partials/pm_extensions.php:151
 #: admin/partials/premium_setting_option.php:19
 #: includes/class-profile-magic-extensions.php:67
 msgid "Custom User Profile Slugs"
 msgstr ""
 
-#: admin/partials/global-settings.php:305
+#: admin/partials/global-settings.php:317
 msgid "Edit and define slugs in profile permalinks"
 msgstr ""
 
-#: admin/partials/global-settings.php:306
-#: admin/partials/global-settings.php:342
-#: admin/partials/global-settings.php:379
-#: admin/partials/global-settings.php:453
-#: admin/partials/global-settings.php:614
-#: admin/partials/global-settings.php:650
-#: admin/partials/global-settings.php:759
-#: admin/partials/global-settings.php:795
-#: admin/partials/global-settings.php:882
-#: admin/partials/global-settings.php:918
-#: admin/partials/global-settings.php:947
-#: admin/partials/global-settings.php:961
-#: admin/partials/global-settings.php:975
-#: admin/partials/global-settings.php:1028
-#: admin/partials/global-settings.php:1045
-#: admin/partials/global-settings.php:1058
-#: admin/partials/global-settings.php:1086
+#: admin/partials/global-settings.php:318
+#: admin/partials/global-settings.php:354
+#: admin/partials/global-settings.php:391
+#: admin/partials/global-settings.php:465
+#: admin/partials/global-settings.php:626
+#: admin/partials/global-settings.php:662
+#: admin/partials/global-settings.php:771
+#: admin/partials/global-settings.php:807
+#: admin/partials/global-settings.php:894
+#: admin/partials/global-settings.php:930
+#: admin/partials/global-settings.php:959
+#: admin/partials/global-settings.php:973
+#: admin/partials/global-settings.php:987
+#: admin/partials/global-settings.php:1040
+#: admin/partials/global-settings.php:1057
+#: admin/partials/global-settings.php:1070
+#: admin/partials/global-settings.php:1098
 #: admin/partials/premium_setting_option.php:21
 #: admin/partials/premium_setting_option.php:44
 #: admin/partials/premium_setting_option.php:67
@@ -4842,7 +4827,7 @@ msgstr ""
 msgid "Free"
 msgstr ""
 
-#: admin/partials/global-settings.php:310
+#: admin/partials/global-settings.php:322
 #: admin/partials/pm_extensions.php:162
 #: includes/class-profile-magic-extensions.php:71
 msgid ""
@@ -4852,26 +4837,26 @@ msgid ""
 "slugs."
 msgstr ""
 
-#: admin/partials/global-settings.php:312
-#: admin/partials/global-settings.php:347
-#: admin/partials/global-settings.php:384
-#: admin/partials/global-settings.php:458
-#: admin/partials/global-settings.php:619
-#: admin/partials/global-settings.php:655
-#: admin/partials/global-settings.php:764
-#: admin/partials/global-settings.php:800
-#: admin/partials/global-settings.php:886
-#: admin/partials/global-settings.php:922
-#: admin/partials/global-settings.php:951
-#: admin/partials/global-settings.php:965
-#: admin/partials/global-settings.php:979
-#: admin/partials/global-settings.php:1032
-#: admin/partials/global-settings.php:1049
-#: admin/partials/global-settings.php:1062
+#: admin/partials/global-settings.php:324
+#: admin/partials/global-settings.php:359
+#: admin/partials/global-settings.php:396
+#: admin/partials/global-settings.php:470
+#: admin/partials/global-settings.php:631
+#: admin/partials/global-settings.php:667
+#: admin/partials/global-settings.php:776
+#: admin/partials/global-settings.php:812
+#: admin/partials/global-settings.php:898
+#: admin/partials/global-settings.php:934
+#: admin/partials/global-settings.php:963
+#: admin/partials/global-settings.php:977
+#: admin/partials/global-settings.php:991
+#: admin/partials/global-settings.php:1044
+#: admin/partials/global-settings.php:1061
+#: admin/partials/global-settings.php:1074
 msgid "Download Now"
 msgstr ""
 
-#: admin/partials/global-settings.php:323
+#: admin/partials/global-settings.php:335
 #: admin/partials/pm_extensions.php:128
 #: admin/partials/premium_setting_option.php:30
 #: admin/partials/shortcode.php:3526
@@ -4880,11 +4865,11 @@ msgstr ""
 msgid "Group Photos"
 msgstr ""
 
-#: admin/partials/global-settings.php:324
+#: admin/partials/global-settings.php:336
 msgid "Turn Group Photos on/ off"
 msgstr ""
 
-#: admin/partials/global-settings.php:327
+#: admin/partials/global-settings.php:339
 #: includes/class-profile-magic-extensions.php:58
 msgid ""
 "Allow your users to create and share Photo Albums "
@@ -4893,43 +4878,43 @@ msgid ""
 "different photos."
 msgstr ""
 
-#: admin/partials/global-settings.php:329
-#: admin/partials/global-settings.php:366
-#: admin/partials/global-settings.php:402
-#: admin/partials/global-settings.php:421
-#: admin/partials/global-settings.php:439
-#: admin/partials/global-settings.php:475
-#: admin/partials/global-settings.php:492
-#: admin/partials/global-settings.php:510
-#: admin/partials/global-settings.php:528
-#: admin/partials/global-settings.php:547
-#: admin/partials/global-settings.php:564
-#: admin/partials/global-settings.php:582
-#: admin/partials/global-settings.php:601
-#: admin/partials/global-settings.php:637
-#: admin/partials/global-settings.php:673
-#: admin/partials/global-settings.php:691
-#: admin/partials/global-settings.php:710
-#: admin/partials/global-settings.php:727
-#: admin/partials/global-settings.php:746
-#: admin/partials/global-settings.php:782
-#: admin/partials/global-settings.php:818
-#: admin/partials/global-settings.php:836
-#: admin/partials/global-settings.php:854
-#: admin/partials/global-settings.php:871
-#: admin/partials/global-settings.php:904
-#: admin/partials/global-settings.php:936
-#: admin/partials/global-settings.php:998
-#: admin/partials/global-settings.php:1016
-#: admin/partials/global-settings.php:1077
-#: admin/partials/global-settings.php:1090
-#: admin/partials/global-settings.php:1104
-#: admin/partials/global-settings.php:1119
-#: admin/partials/global-settings.php:1133
+#: admin/partials/global-settings.php:341
+#: admin/partials/global-settings.php:378
+#: admin/partials/global-settings.php:414
+#: admin/partials/global-settings.php:433
+#: admin/partials/global-settings.php:451
+#: admin/partials/global-settings.php:487
+#: admin/partials/global-settings.php:504
+#: admin/partials/global-settings.php:522
+#: admin/partials/global-settings.php:540
+#: admin/partials/global-settings.php:559
+#: admin/partials/global-settings.php:576
+#: admin/partials/global-settings.php:594
+#: admin/partials/global-settings.php:613
+#: admin/partials/global-settings.php:649
+#: admin/partials/global-settings.php:685
+#: admin/partials/global-settings.php:703
+#: admin/partials/global-settings.php:722
+#: admin/partials/global-settings.php:739
+#: admin/partials/global-settings.php:758
+#: admin/partials/global-settings.php:794
+#: admin/partials/global-settings.php:830
+#: admin/partials/global-settings.php:848
+#: admin/partials/global-settings.php:866
+#: admin/partials/global-settings.php:883
+#: admin/partials/global-settings.php:916
+#: admin/partials/global-settings.php:948
+#: admin/partials/global-settings.php:1010
+#: admin/partials/global-settings.php:1028
+#: admin/partials/global-settings.php:1089
+#: admin/partials/global-settings.php:1102
+#: admin/partials/global-settings.php:1116
+#: admin/partials/global-settings.php:1131
+#: admin/partials/global-settings.php:1145
 msgid "Interested? Checkout more information"
 msgstr ""
 
-#: admin/partials/global-settings.php:341
+#: admin/partials/global-settings.php:353
 #: admin/partials/pm_extensions.php:104
 #: admin/partials/premium_setting_option.php:41
 #: admin/partials/shortcode.php:1213
@@ -4937,12 +4922,12 @@ msgstr ""
 msgid "User Display Name"
 msgstr ""
 
-#: admin/partials/global-settings.php:342
+#: admin/partials/global-settings.php:354
 #: admin/partials/premium_setting_option.php:43
 msgid "Customize display names, define patterns."
 msgstr ""
 
-#: admin/partials/global-settings.php:345
+#: admin/partials/global-settings.php:357
 #: admin/partials/pm_extensions.php:115
 #: includes/class-profile-magic-extensions.php:45
 msgid ""
@@ -4953,18 +4938,18 @@ msgid ""
 "different groups stand out!"
 msgstr ""
 
-#: admin/partials/global-settings.php:360
+#: admin/partials/global-settings.php:372
 #: admin/partials/pm_extensions.php:174
 #: admin/partials/premium_setting_option.php:53
 #: includes/class-profile-magic-extensions.php:78
 msgid "Custom Group Properties"
 msgstr ""
 
-#: admin/partials/global-settings.php:361
+#: admin/partials/global-settings.php:373
 msgid "Customized group fields"
 msgstr ""
 
-#: admin/partials/global-settings.php:364
+#: admin/partials/global-settings.php:376
 #: admin/partials/pm_extensions.php:185
 #: includes/class-profile-magic-extensions.php:80
 msgid ""
@@ -4974,18 +4959,18 @@ msgid ""
 "profile pages."
 msgstr ""
 
-#: admin/partials/global-settings.php:378
+#: admin/partials/global-settings.php:390
 #: admin/partials/pm_extensions.php:243
 #: admin/partials/premium_setting_option.php:65
 #: includes/class-profile-magic-extensions.php:120
 msgid "bbPress Integration"
 msgstr ""
 
-#: admin/partials/global-settings.php:379
+#: admin/partials/global-settings.php:391
 msgid "Configure bbPress related settings"
 msgstr ""
 
-#: admin/partials/global-settings.php:382
+#: admin/partials/global-settings.php:394
 #: admin/partials/pm_extensions.php:254
 #: includes/class-profile-magic-extensions.php:122
 msgid ""
@@ -4994,62 +4979,62 @@ msgid ""
 "community forums plugin."
 msgstr ""
 
-#: admin/partials/global-settings.php:396
+#: admin/partials/global-settings.php:408
 #: admin/partials/pm_extensions.php:197
 #: admin/partials/premium_setting_option.php:77
 #: includes/class-profile-magic-extensions.php:92
 msgid "User Geolocation Maps"
 msgstr ""
 
-#: admin/partials/global-settings.php:397
+#: admin/partials/global-settings.php:409
 msgid "Map APIs and settings"
 msgstr ""
 
-#: admin/partials/global-settings.php:415
+#: admin/partials/global-settings.php:427
 #: admin/partials/pm_extensions.php:220
 #: admin/partials/premium_setting_option.php:88
 #: includes/class-profile-magic-extensions.php:106
 msgid "Frontend Group Creator"
 msgstr ""
 
-#: admin/partials/global-settings.php:416
+#: admin/partials/global-settings.php:428
 #: admin/partials/premium_setting_option.php:90
 msgid "Customized Front End Groups."
 msgstr ""
 
-#: admin/partials/global-settings.php:433
+#: admin/partials/global-settings.php:445
 #: admin/partials/pm_extensions.php:289
 #: admin/partials/premium_setting_option.php:100
 #: includes/class-profile-magic-extensions.php:149
 msgid "MailChimp Integration"
 msgstr ""
 
-#: admin/partials/global-settings.php:434
+#: admin/partials/global-settings.php:446
 #: admin/partials/premium_setting_option.php:102
 msgid "Enable or disable MailChimp integration."
 msgstr ""
 
-#: admin/partials/global-settings.php:437
+#: admin/partials/global-settings.php:449
 msgid ""
 "Assign ProfileGrid Users to MailChimp lists with "
 "custom field mapping and options for Users to "
 "manage subscriptions."
 msgstr ""
 
-#: admin/partials/global-settings.php:452
+#: admin/partials/global-settings.php:464
 #: admin/partials/pm_extensions.php:266
 #: admin/partials/premium_setting_option.php:112
 #: includes/class-profile-magic-extensions.php:134
 msgid "WooCommerce Integration"
 msgstr ""
 
-#: admin/partials/global-settings.php:453
+#: admin/partials/global-settings.php:465
 #: admin/partials/pm-settings.php:167
 #: admin/partials/premium_setting_option.php:114
 msgid "Define WooCommerce integration parameters."
 msgstr ""
 
-#: admin/partials/global-settings.php:456
+#: admin/partials/global-settings.php:468
 msgid ""
 "Combine the power of ProfileGrid's User Profiles, "
 "Groups & Communities with WooCommerce shopping "
@@ -5057,19 +5042,19 @@ msgid ""
 "experience."
 msgstr ""
 
-#: admin/partials/global-settings.php:469
+#: admin/partials/global-settings.php:481
 #: admin/partials/pm_extensions.php:312
 #: admin/partials/premium_setting_option.php:124
 #: includes/class-profile-magic-extensions.php:163
 msgid "Social Login"
 msgstr ""
 
-#: admin/partials/global-settings.php:470
+#: admin/partials/global-settings.php:482
 #: admin/partials/premium_setting_option.php:126
 msgid "Configure social networks."
 msgstr ""
 
-#: admin/partials/global-settings.php:473
+#: admin/partials/global-settings.php:485
 #: admin/partials/pm_extensions.php:323
 #: includes/class-profile-magic-extensions.php:165
 msgid ""
@@ -5078,20 +5063,20 @@ msgid ""
 "accounts can be managed from Profile settings."
 msgstr ""
 
-#: admin/partials/global-settings.php:486
+#: admin/partials/global-settings.php:498
 #: admin/partials/pm_extensions.php:335
 #: admin/partials/premium_setting_option.php:136
 #: includes/class-profile-magic-extensions.php:177
 msgid "Custom User Profile Tabs"
 msgstr ""
 
-#: admin/partials/global-settings.php:487
+#: admin/partials/global-settings.php:499
 msgid ""
 "Display user authored custom post type data or "
 "shortcode"
 msgstr ""
 
-#: admin/partials/global-settings.php:490
+#: admin/partials/global-settings.php:502
 msgid ""
 "Create and add custom tabs to user profiles with "
 "data fetched from other plugins. Ultimate tool "
@@ -5104,18 +5089,18 @@ msgid ""
 "display as part of user's profile."
 msgstr ""
 
-#: admin/partials/global-settings.php:504
+#: admin/partials/global-settings.php:516
 #: admin/partials/pm_extensions.php:430
 #: admin/partials/premium_setting_option.php:149
 #: includes/class-profile-magic-extensions.php:233
 msgid "myCred Integration"
 msgstr ""
 
-#: admin/partials/global-settings.php:505
+#: admin/partials/global-settings.php:517
 msgid "Integrate myCRED with User Profiles"
 msgstr ""
 
-#: admin/partials/global-settings.php:508
+#: admin/partials/global-settings.php:520
 #: admin/partials/pm_extensions.php:441
 #: includes/class-profile-magic-extensions.php:235
 msgid ""
@@ -5126,19 +5111,19 @@ msgid ""
 "based on pre-set rules."
 msgstr ""
 
-#: admin/partials/global-settings.php:522
+#: admin/partials/global-settings.php:534
 #: admin/partials/premium_setting_option.php:160
 msgid "User Photos"
 msgstr ""
 
-#: admin/partials/global-settings.php:523
+#: admin/partials/global-settings.php:535
 #: admin/partials/premium_setting_option.php:162
 msgid ""
 "Configure Photos and Photo Albums for User "
 "Profiles."
 msgstr ""
 
-#: admin/partials/global-settings.php:526
+#: admin/partials/global-settings.php:538
 #: admin/partials/pm_extensions.php:611
 #: includes/class-profile-magic-extensions.php:332
 msgid ""
@@ -5146,8 +5131,8 @@ msgid ""
 "on their user profiles."
 msgstr ""
 
-#: admin/partials/global-settings.php:541
-#: admin/partials/global-settings.php:1178
+#: admin/partials/global-settings.php:553
+#: admin/partials/global-settings.php:1190
 #: admin/partials/pm_extensions.php:624
 #: admin/partials/premium_setting_option.php:171
 #: admin/partials/profile-magic-paypal-admin-display.php:10
@@ -5155,14 +5140,14 @@ msgstr ""
 msgid "Menu Restrictions"
 msgstr ""
 
-#: admin/partials/global-settings.php:542
-#: admin/partials/global-settings.php:1179
+#: admin/partials/global-settings.php:554
+#: admin/partials/global-settings.php:1191
 #: admin/partials/premium_setting_option.php:173
 #: admin/partials/profile-magic-paypal-admin-display.php:12
 msgid "Define groups to show/ hide menus."
 msgstr ""
 
-#: admin/partials/global-settings.php:545
+#: admin/partials/global-settings.php:557
 #: admin/partials/pm_extensions.php:635
 #: includes/class-profile-magic-extensions.php:345
 msgid ""
@@ -5176,7 +5161,7 @@ msgid ""
 "membership sites."
 msgstr ""
 
-#: admin/partials/global-settings.php:558
+#: admin/partials/global-settings.php:570
 #: admin/partials/pm-settings.php:198
 #: admin/partials/pm_extensions.php:480
 #: admin/partials/premium_setting_option.php:182
@@ -5185,7 +5170,7 @@ msgstr ""
 msgid "WooCommerce Wishlist Integration"
 msgstr ""
 
-#: admin/partials/global-settings.php:559
+#: admin/partials/global-settings.php:571
 #: admin/partials/pm-settings.php:199
 #: admin/partials/premium_setting_option.php:184
 msgid ""
@@ -5193,7 +5178,7 @@ msgid ""
 "parameters."
 msgstr ""
 
-#: admin/partials/global-settings.php:562
+#: admin/partials/global-settings.php:574
 msgid ""
 "Add WooCommerce products to your Wishlist to "
 "purchase them easily later. Your WooCommerce "
@@ -5202,19 +5187,19 @@ msgid ""
 "manage it completely."
 msgstr ""
 
-#: admin/partials/global-settings.php:576
+#: admin/partials/global-settings.php:588
 #: admin/partials/pm_extensions.php:504
 #: admin/partials/premium_setting_option.php:193
 #: includes/class-profile-magic-extensions.php:275
 msgid "Instagram Integration"
 msgstr ""
 
-#: admin/partials/global-settings.php:577
+#: admin/partials/global-settings.php:589
 #: admin/partials/premium_setting_option.php:195
 msgid "Configure Instagram Integration."
 msgstr ""
 
-#: admin/partials/global-settings.php:580
+#: admin/partials/global-settings.php:592
 #: admin/partials/pm_extensions.php:515
 #: includes/class-profile-magic-extensions.php:277
 msgid ""
@@ -5222,7 +5207,7 @@ msgid ""
 "user’s Instagram photos displayed in the tab."
 msgstr ""
 
-#: admin/partials/global-settings.php:595
+#: admin/partials/global-settings.php:607
 #: admin/partials/pm_extensions.php:56
 #: admin/partials/premium_setting_option.php:203
 #: includes/class-profile-magic-extensions.php:15
@@ -5230,12 +5215,12 @@ msgstr ""
 msgid "Group Wall"
 msgstr ""
 
-#: admin/partials/global-settings.php:596
+#: admin/partials/global-settings.php:608
 #: admin/partials/premium_setting_option.php:205
 msgid "Configuration for Group Wall Extension."
 msgstr ""
 
-#: admin/partials/global-settings.php:599
+#: admin/partials/global-settings.php:611
 msgid ""
 "A brand new ProfileGrid extension that adds "
 "social activity to your User Groups. Now users "
@@ -5244,19 +5229,19 @@ msgid ""
 "accessible from Group page as a new tab."
 msgstr ""
 
-#: admin/partials/global-settings.php:613
+#: admin/partials/global-settings.php:625
 #: admin/partials/pm_extensions.php:552
 #: admin/partials/premium_setting_option.php:213
 #: includes/class-profile-magic-extensions.php:303
 msgid "Login Logout Menu"
 msgstr ""
 
-#: admin/partials/global-settings.php:614
+#: admin/partials/global-settings.php:626
 #: admin/partials/premium_setting_option.php:215
 msgid "Configure menu items."
 msgstr ""
 
-#: admin/partials/global-settings.php:617
+#: admin/partials/global-settings.php:629
 msgid ""
 "Now you can add contextual login menu item to "
 "your website menu(s) with few simple clicks. The "
@@ -5265,7 +5250,7 @@ msgid ""
 "Profile, User Groups and Password Recovery items."
 msgstr ""
 
-#: admin/partials/global-settings.php:631
+#: admin/partials/global-settings.php:643
 #: admin/partials/pm-settings.php:182
 #: admin/partials/pm_extensions.php:382
 #: admin/partials/premium_setting_option.php:223
@@ -5273,7 +5258,7 @@ msgstr ""
 msgid "WooCommerce Extensions Integration"
 msgstr ""
 
-#: admin/partials/global-settings.php:632
+#: admin/partials/global-settings.php:644
 #: admin/partials/pm-settings.php:183
 #: admin/partials/premium_setting_option.php:225
 msgid ""
@@ -5281,7 +5266,7 @@ msgid ""
 "parameters."
 msgstr ""
 
-#: admin/partials/global-settings.php:635
+#: admin/partials/global-settings.php:647
 #: admin/partials/pm_extensions.php:393
 #: includes/class-profile-magic-extensions.php:207
 msgid ""
@@ -5290,8 +5275,8 @@ msgid ""
 "WooCommerce extensions."
 msgstr ""
 
-#: admin/partials/global-settings.php:649
-#: admin/partials/global-settings.php:1197
+#: admin/partials/global-settings.php:661
+#: admin/partials/global-settings.php:1209
 #: admin/partials/pm_extensions.php:455
 #: admin/partials/premium_setting_option.php:233
 #: admin/partials/profile-magic-paypal-admin-display.php:20
@@ -5299,14 +5284,14 @@ msgstr ""
 msgid "EventPrime Integration"
 msgstr ""
 
-#: admin/partials/global-settings.php:650
-#: admin/partials/global-settings.php:1198
+#: admin/partials/global-settings.php:662
+#: admin/partials/global-settings.php:1210
 #: admin/partials/premium_setting_option.php:235
 #: admin/partials/profile-magic-paypal-admin-display.php:22
 msgid "Configure integration with events."
 msgstr ""
 
-#: admin/partials/global-settings.php:653
+#: admin/partials/global-settings.php:665
 msgid ""
 "Create ProfileGrid Group Events by Integrating "
 "ProfileGrid User Groups with EventPrime Events. "
@@ -5315,8 +5300,8 @@ msgid ""
 "own ProfileGrid Group Events."
 msgstr ""
 
-#: admin/partials/global-settings.php:667
-#: admin/partials/global-settings.php:1244
+#: admin/partials/global-settings.php:679
+#: admin/partials/global-settings.php:1256
 #: admin/partials/pm_extensions.php:358
 #: admin/partials/premium_setting_option.php:243
 #: admin/partials/profile-magic-paypal-admin-display.php:42
@@ -5324,11 +5309,11 @@ msgstr ""
 msgid "Advanced Group Manager"
 msgstr ""
 
-#: admin/partials/global-settings.php:668
+#: admin/partials/global-settings.php:680
 msgid "More power to your group managers.!"
 msgstr ""
 
-#: admin/partials/global-settings.php:671
+#: admin/partials/global-settings.php:683
 #: admin/partials/pm_extensions.php:369
 #: includes/class-profile-magic-extensions.php:193
 msgid ""
@@ -5339,8 +5324,8 @@ msgid ""
 "management area."
 msgstr ""
 
-#: admin/partials/global-settings.php:685
-#: admin/partials/global-settings.php:1261
+#: admin/partials/global-settings.php:697
+#: admin/partials/global-settings.php:1273
 #: admin/partials/pm_extensions.php:406
 #: admin/partials/premium_setting_option.php:253
 #: admin/partials/profile-magic-paypal-admin-display.php:52
@@ -5348,14 +5333,14 @@ msgstr ""
 msgid "Multiple Group Managers"
 msgstr ""
 
-#: admin/partials/global-settings.php:686
-#: admin/partials/global-settings.php:1262
+#: admin/partials/global-settings.php:698
+#: admin/partials/global-settings.php:1274
 #: admin/partials/premium_setting_option.php:255
 #: admin/partials/profile-magic-paypal-admin-display.php:54
 msgid "Define additional group managers."
 msgstr ""
 
-#: admin/partials/global-settings.php:689
+#: admin/partials/global-settings.php:701
 #: admin/partials/pm_extensions.php:417
 #: includes/class-profile-magic-extensions.php:221
 msgid ""
@@ -5365,8 +5350,8 @@ msgid ""
 "them sharing the same level of control."
 msgstr ""
 
-#: admin/partials/global-settings.php:704
-#: admin/partials/global-settings.php:1291
+#: admin/partials/global-settings.php:716
+#: admin/partials/global-settings.php:1303
 #: admin/partials/pm_extensions.php:528
 #: admin/partials/premium_setting_option.php:263
 #: admin/partials/profile-magic-paypal-admin-display.php:62
@@ -5374,14 +5359,14 @@ msgstr ""
 msgid "User Profile Labels"
 msgstr ""
 
-#: admin/partials/global-settings.php:705
-#: admin/partials/global-settings.php:1292
+#: admin/partials/global-settings.php:717
+#: admin/partials/global-settings.php:1304
 #: admin/partials/premium_setting_option.php:265
 #: admin/partials/profile-magic-paypal-admin-display.php:64
 msgid "Add and edit label properties."
 msgstr ""
 
-#: admin/partials/global-settings.php:708
+#: admin/partials/global-settings.php:720
 msgid ""
 "Allow user to add Profile Labels to their User "
 "Profiles as an additional way to list important "
@@ -5389,8 +5374,8 @@ msgid ""
 "designation."
 msgstr ""
 
-#: admin/partials/global-settings.php:721
-#: admin/partials/global-settings.php:1224
+#: admin/partials/global-settings.php:733
+#: admin/partials/global-settings.php:1236
 #: admin/partials/pm_extensions.php:80
 #: admin/partials/premium_setting_option.php:273
 #: admin/partials/profile-magic-paypal-admin-display.php:31
@@ -5398,14 +5383,14 @@ msgstr ""
 msgid "Stripe Payments"
 msgstr ""
 
-#: admin/partials/global-settings.php:722
-#: admin/partials/global-settings.php:1225
+#: admin/partials/global-settings.php:734
+#: admin/partials/global-settings.php:1237
 #: admin/partials/premium_setting_option.php:275
 #: admin/partials/profile-magic-paypal-admin-display.php:33
 msgid "Stripe Keys, Currency etc."
 msgstr ""
 
-#: admin/partials/global-settings.php:725
+#: admin/partials/global-settings.php:737
 #: admin/partials/pm_extensions.php:92
 #: includes/class-profile-magic-extensions.php:32
 msgid ""
@@ -5414,28 +5399,28 @@ msgid ""
 "integrating popular Stripe payment gateway."
 msgstr ""
 
-#: admin/partials/global-settings.php:740
+#: admin/partials/global-settings.php:752
 #: admin/partials/pm_extensions.php:576
 #: admin/partials/premium_setting_option.php:284
 #: includes/class-profile-magic-extensions.php:316
 msgid "User Profile Status"
 msgstr ""
 
-#: admin/partials/global-settings.php:741
+#: admin/partials/global-settings.php:753
 #: admin/partials/premium_setting_option.php:286
 msgid ""
 "Enable/ Disable User Profile Status and set User "
 "Profile Status visibility duration."
 msgstr ""
 
-#: admin/partials/global-settings.php:744
+#: admin/partials/global-settings.php:756
 msgid ""
 "Now users can upload statuses to their user "
 "profiles. Users can view statuses on their own "
 "profiles and other users' profiles."
 msgstr ""
 
-#: admin/partials/global-settings.php:758
+#: admin/partials/global-settings.php:770
 #: admin/partials/manage-groups.php:120
 #: admin/partials/pm_extensions.php:648
 #: admin/partials/premium_setting_option.php:294
@@ -5443,13 +5428,13 @@ msgstr ""
 msgid "Demo Content"
 msgstr ""
 
-#: admin/partials/global-settings.php:759
+#: admin/partials/global-settings.php:771
 #: admin/partials/premium_setting_option.php:296
 msgid ""
 "Import demo content like groups fields and users."
 msgstr ""
 
-#: admin/partials/global-settings.php:762
+#: admin/partials/global-settings.php:774
 msgid ""
 "This dynamic extension enables admin to import "
 "demo content. The admin can also import these "
@@ -5461,20 +5446,20 @@ msgid ""
 "import."
 msgstr ""
 
-#: admin/partials/global-settings.php:776
+#: admin/partials/global-settings.php:788
 #: admin/partials/pm_extensions.php:672
 #: admin/partials/premium_setting_option.php:304
 #: includes/class-profile-magic-extensions.php:369
 msgid "WooCommerce Product Integration"
 msgstr ""
 
-#: admin/partials/global-settings.php:777
+#: admin/partials/global-settings.php:789
 #: admin/partials/premium_setting_option.php:306
 msgid ""
 "Define WooCommerce Product integration parameters."
 msgstr ""
 
-#: admin/partials/global-settings.php:780
+#: admin/partials/global-settings.php:792
 #: admin/partials/pm_extensions.php:683
 #: includes/class-profile-magic-extensions.php:371
 msgid ""
@@ -5485,8 +5470,8 @@ msgid ""
 "they make on WooCommerce."
 msgstr ""
 
-#: admin/partials/global-settings.php:794
-#: admin/partials/global-settings.php:1311
+#: admin/partials/global-settings.php:806
+#: admin/partials/global-settings.php:1323
 #: admin/partials/pm_extensions.php:721
 #: admin/partials/premium_setting_option.php:314
 #: admin/partials/profile-magic-paypal-admin-display.php:72
@@ -5495,14 +5480,14 @@ msgstr ""
 msgid "Hero Banner"
 msgstr ""
 
-#: admin/partials/global-settings.php:795
-#: admin/partials/global-settings.php:1312
+#: admin/partials/global-settings.php:807
+#: admin/partials/global-settings.php:1324
 #: admin/partials/premium_setting_option.php:316
 #: admin/partials/profile-magic-paypal-admin-display.php:74
 msgid "Define which images to display on banner."
 msgstr ""
 
-#: admin/partials/global-settings.php:798
+#: admin/partials/global-settings.php:810
 #: admin/partials/pm_extensions.php:732
 #: admin/partials/shortcode.php:3893
 #: includes/class-profile-magic-extensions.php:397
@@ -5513,21 +5498,21 @@ msgid ""
 "and columns of your choice."
 msgstr ""
 
-#: admin/partials/global-settings.php:812
+#: admin/partials/global-settings.php:824
 #: admin/partials/pm_extensions.php:696
 #: admin/partials/premium_setting_option.php:324
 #: includes/class-profile-magic-extensions.php:382
 msgid "WooCommerce Subscription Integration"
 msgstr ""
 
-#: admin/partials/global-settings.php:813
+#: admin/partials/global-settings.php:825
 #: admin/partials/premium_setting_option.php:326
 msgid ""
 "Define WooCommerce Product/Subscription "
 "integration parameters."
 msgstr ""
 
-#: admin/partials/global-settings.php:816
+#: admin/partials/global-settings.php:828
 #: admin/partials/pm_extensions.php:707
 #: includes/class-profile-magic-extensions.php:384
 msgid ""
@@ -5536,19 +5521,19 @@ msgid ""
 "the users based on WooCommerce subscription."
 msgstr ""
 
-#: admin/partials/global-settings.php:830
+#: admin/partials/global-settings.php:842
 #: admin/partials/pm_extensions.php:745
 #: admin/partials/premium_setting_option.php:335
 #: includes/class-profile-magic-extensions.php:408
 msgid "WooCommerce Members Discount"
 msgstr ""
 
-#: admin/partials/global-settings.php:831
+#: admin/partials/global-settings.php:843
 msgid ""
 "Enable/Disable the Custom Discount on Products"
 msgstr ""
 
-#: admin/partials/global-settings.php:834
+#: admin/partials/global-settings.php:846
 msgid ""
 "This extension allows adding discounts on "
 "WooCommerce products purchase based on group "
@@ -5557,36 +5542,36 @@ msgid ""
 "fixed amount or a percentage of the product price."
 msgstr ""
 
-#: admin/partials/global-settings.php:848
+#: admin/partials/global-settings.php:860
 #: admin/partials/pm_extensions.php:769
 #: admin/partials/premium_setting_option.php:345
 #: includes/class-profile-magic-extensions.php:421
 msgid "WooCommerce Product Tabs"
 msgstr ""
 
-#: admin/partials/global-settings.php:849
+#: admin/partials/global-settings.php:861
 msgid "Enable/Disable the WooCommerce Product Tabs"
 msgstr ""
 
-#: admin/partials/global-settings.php:852
+#: admin/partials/global-settings.php:864
 msgid ""
 "This extension allows adding custom tabs on "
 "WooCommerce products. It allows enabling/"
 "disabling the custom tabs on specific products."
 msgstr ""
 
-#: admin/partials/global-settings.php:865
+#: admin/partials/global-settings.php:877
 #: admin/partials/pm_extensions.php:793
 #: admin/partials/premium_setting_option.php:356
 #: includes/class-profile-magic-extensions.php:434
 msgid "Online Users"
 msgstr ""
 
-#: admin/partials/global-settings.php:866
+#: admin/partials/global-settings.php:878
 msgid "Turn Online Users on/off"
 msgstr ""
 
-#: admin/partials/global-settings.php:869
+#: admin/partials/global-settings.php:881
 #: admin/partials/pm_extensions.php:804
 #: includes/class-profile-magic-extensions.php:436
 msgid ""
@@ -5594,7 +5579,7 @@ msgid ""
 "their profile images and display names."
 msgstr ""
 
-#: admin/partials/global-settings.php:881
+#: admin/partials/global-settings.php:893
 #: admin/partials/pm_extensions.php:817
 #: admin/partials/premium_setting_option.php:367
 #: admin/partials/shortcode.php:917
@@ -5602,11 +5587,11 @@ msgstr ""
 msgid "User Activities"
 msgstr ""
 
-#: admin/partials/global-settings.php:882
+#: admin/partials/global-settings.php:894
 msgid "Manage User activities"
 msgstr ""
 
-#: admin/partials/global-settings.php:885
+#: admin/partials/global-settings.php:897
 #: admin/partials/pm_extensions.php:828
 #: includes/class-profile-magic-extensions.php:449
 msgid ""
@@ -5615,19 +5600,19 @@ msgid ""
 "widget area of your website."
 msgstr ""
 
-#: admin/partials/global-settings.php:898
+#: admin/partials/global-settings.php:910
 #: admin/partials/premium_setting_option.php:378
 msgid "Woocommerce Product Recommendations"
 msgstr ""
 
-#: admin/partials/global-settings.php:899
+#: admin/partials/global-settings.php:911
 #: admin/partials/premium_setting_option.php:380
 msgid ""
 "Define Woocommerce Product Recommendations "
 "integration parameters."
 msgstr ""
 
-#: admin/partials/global-settings.php:902
+#: admin/partials/global-settings.php:914
 #: admin/partials/pm_extensions.php:852
 #: includes/class-profile-magic-extensions.php:462
 msgid ""
@@ -5635,7 +5620,7 @@ msgid ""
 "profiles based on the user’s purchase history."
 msgstr ""
 
-#: admin/partials/global-settings.php:917
+#: admin/partials/global-settings.php:929
 #: admin/partials/pm_extensions.php:865
 #: admin/partials/premium_setting_option.php:390
 #: admin/partials/shortcode.php:986
@@ -5643,11 +5628,11 @@ msgstr ""
 msgid "Recent User Signups"
 msgstr ""
 
-#: admin/partials/global-settings.php:918
+#: admin/partials/global-settings.php:930
 msgid "Displays a list of recently signup users"
 msgstr ""
 
-#: admin/partials/global-settings.php:921
+#: admin/partials/global-settings.php:933
 #: admin/partials/pm_extensions.php:876
 #: includes/class-profile-magic-extensions.php:475
 msgid ""
@@ -5657,19 +5642,19 @@ msgid ""
 "custom link."
 msgstr ""
 
-#: admin/partials/global-settings.php:931
+#: admin/partials/global-settings.php:943
 #: admin/partials/pm_extensions.php:889
 #: admin/partials/premium_setting_option.php:401
 #: includes/class-profile-magic-extensions.php:486
 msgid "User Profile Reviews"
 msgstr ""
 
-#: admin/partials/global-settings.php:932
+#: admin/partials/global-settings.php:944
 #: admin/partials/premium_setting_option.php:403
 msgid "Configuration for User Profile Reviews."
 msgstr ""
 
-#: admin/partials/global-settings.php:935
+#: admin/partials/global-settings.php:947
 #: admin/partials/pm_extensions.php:900
 #: includes/class-profile-magic-extensions.php:488
 msgid ""
@@ -5679,20 +5664,20 @@ msgid ""
 "different scenarios."
 msgstr ""
 
-#: admin/partials/global-settings.php:946
+#: admin/partials/global-settings.php:958
 #: admin/partials/pm_extensions.php:913
 #: admin/partials/premium_setting_option.php:412
 #: includes/class-profile-magic-extensions.php:499
 msgid "User Groups Slider"
 msgstr ""
 
-#: admin/partials/global-settings.php:947
+#: admin/partials/global-settings.php:959
 #: admin/partials/premium_setting_option.php:414
 msgid "Turn Groups Carousel Widget on/off."
 msgstr ""
 
-#: admin/partials/global-settings.php:950
-#: admin/partials/global-settings.php:964
+#: admin/partials/global-settings.php:962
+#: admin/partials/global-settings.php:976
 #: admin/partials/pm_extensions.php:924
 #: admin/partials/pm_extensions.php:948
 #: includes/class-profile-magic-extensions.php:501
@@ -5703,20 +5688,20 @@ msgid ""
 "configurable for your requirements."
 msgstr ""
 
-#: admin/partials/global-settings.php:960
+#: admin/partials/global-settings.php:972
 #: admin/partials/pm_extensions.php:937
 #: admin/partials/premium_setting_option.php:423
 #: includes/class-profile-magic-extensions.php:512
 msgid "Users Slider"
 msgstr ""
 
-#: admin/partials/global-settings.php:961
+#: admin/partials/global-settings.php:973
 #: admin/partials/premium_setting_option.php:425
 msgid "Turn Users Carousel Widget on/off."
 msgstr ""
 
-#: admin/partials/global-settings.php:974
-#: admin/partials/global-settings.php:1332
+#: admin/partials/global-settings.php:986
+#: admin/partials/global-settings.php:1344
 #: admin/partials/pm_extensions.php:962
 #: admin/partials/premium_setting_option.php:434
 #: admin/partials/profile-magic-paypal-admin-display.php:83
@@ -5724,13 +5709,13 @@ msgstr ""
 msgid "Featured Group"
 msgstr ""
 
-#: admin/partials/global-settings.php:975
-#: admin/partials/global-settings.php:1333
+#: admin/partials/global-settings.php:987
+#: admin/partials/global-settings.php:1345
 #: admin/partials/premium_setting_option.php:436
 msgid "Turn Featured Group on/off."
 msgstr ""
 
-#: admin/partials/global-settings.php:978
+#: admin/partials/global-settings.php:990
 #: admin/partials/pm_extensions.php:973
 #: includes/class-profile-magic-extensions.php:527
 msgid ""
@@ -5738,19 +5723,19 @@ msgid ""
 "allows you to display featured membership groups."
 msgstr ""
 
-#: admin/partials/global-settings.php:992
+#: admin/partials/global-settings.php:1004
 #: admin/partials/pm_extensions.php:987
 #: admin/partials/premium_setting_option.php:445
 #: includes/class-profile-magic-extensions.php:538
 msgid "Profile Completeness"
 msgstr ""
 
-#: admin/partials/global-settings.php:993
+#: admin/partials/global-settings.php:1005
 #: admin/partials/premium_setting_option.php:447
 msgid "Configure profile completeness settings."
 msgstr ""
 
-#: admin/partials/global-settings.php:996
+#: admin/partials/global-settings.php:1008
 #: admin/partials/pm_extensions.php:998
 #: includes/class-profile-magic-extensions.php:540
 msgid ""
@@ -5759,19 +5744,19 @@ msgid ""
 "out profile data."
 msgstr ""
 
-#: admin/partials/global-settings.php:1010
+#: admin/partials/global-settings.php:1022
 #: admin/partials/pm_extensions.php:1011
 #: admin/partials/premium_setting_option.php:456
 #: includes/class-profile-magic-extensions.php:551
 msgid "Widgets Privacy"
 msgstr ""
 
-#: admin/partials/global-settings.php:1011
+#: admin/partials/global-settings.php:1023
 #: admin/partials/premium_setting_option.php:458
 msgid "Turn Widgets Privacy on/off."
 msgstr ""
 
-#: admin/partials/global-settings.php:1014
+#: admin/partials/global-settings.php:1026
 #: admin/partials/pm_extensions.php:1022
 #: includes/class-profile-magic-extensions.php:553
 msgid ""
@@ -5783,19 +5768,19 @@ msgid ""
 "different types of audiences."
 msgstr ""
 
-#: admin/partials/global-settings.php:1027
+#: admin/partials/global-settings.php:1039
 #: admin/partials/pm_extensions.php:1035
 #: admin/partials/premium_setting_option.php:467
 #: includes/class-profile-magic-extensions.php:564
 msgid "Zapier Integration"
 msgstr ""
 
-#: admin/partials/global-settings.php:1028
+#: admin/partials/global-settings.php:1040
 #: admin/partials/premium_setting_option.php:469
 msgid "Define Zapier integration parameters."
 msgstr ""
 
-#: admin/partials/global-settings.php:1031
+#: admin/partials/global-settings.php:1043
 #: admin/partials/pm_extensions.php:1046
 #: includes/class-profile-magic-extensions.php:566
 msgid ""
@@ -5805,19 +5790,19 @@ msgid ""
 "to work with ProfileGrid triggers."
 msgstr ""
 
-#: admin/partials/global-settings.php:1044
+#: admin/partials/global-settings.php:1056
 #: admin/partials/pm_extensions.php:1059
 #: admin/partials/premium_setting_option.php:478
 #: includes/class-profile-magic-extensions.php:577
 msgid "MailPoet Integration"
 msgstr ""
 
-#: admin/partials/global-settings.php:1045
+#: admin/partials/global-settings.php:1057
 #: admin/partials/premium_setting_option.php:480
 msgid "Enable or disable MailPoet integration."
 msgstr ""
 
-#: admin/partials/global-settings.php:1048
+#: admin/partials/global-settings.php:1060
 #: admin/partials/pm_extensions.php:1070
 #: includes/class-profile-magic-extensions.php:579
 msgid ""
@@ -5826,8 +5811,8 @@ msgid ""
 "manage subscriptions."
 msgstr ""
 
-#: admin/partials/global-settings.php:1057
-#: admin/partials/global-settings.php:1345
+#: admin/partials/global-settings.php:1069
+#: admin/partials/global-settings.php:1357
 #: admin/partials/pm_extensions.php:1083
 #: admin/partials/premium_setting_option.php:489
 #: admin/partials/profile-magic-paypal-admin-display.php:94
@@ -5835,12 +5820,12 @@ msgstr ""
 msgid "Elementor Content Restrictions"
 msgstr ""
 
-#: admin/partials/global-settings.php:1058
+#: admin/partials/global-settings.php:1070
 #: admin/partials/premium_setting_option.php:491
 msgid "Turn Elementor Content Restrictions on/off."
 msgstr ""
 
-#: admin/partials/global-settings.php:1061
+#: admin/partials/global-settings.php:1073
 #: admin/partials/pm_extensions.php:1094
 #: includes/class-profile-magic-extensions.php:592
 msgid ""
@@ -5849,8 +5834,8 @@ msgid ""
 "page builder."
 msgstr ""
 
-#: admin/partials/global-settings.php:1072
-#: admin/partials/global-settings.php:1358
+#: admin/partials/global-settings.php:1084
+#: admin/partials/global-settings.php:1370
 #: admin/partials/pm_extensions.php:1107
 #: admin/partials/premium_setting_option.php:500
 #: admin/partials/profile-magic-paypal-admin-display.php:105
@@ -5858,12 +5843,12 @@ msgstr ""
 msgid "Elementor User Login"
 msgstr ""
 
-#: admin/partials/global-settings.php:1073
+#: admin/partials/global-settings.php:1085
 #: admin/partials/premium_setting_option.php:502
 msgid "Turn Elementor User Login on/off."
 msgstr ""
 
-#: admin/partials/global-settings.php:1076
+#: admin/partials/global-settings.php:1088
 #: admin/partials/pm_extensions.php:1118
 #: includes/class-profile-magic-extensions.php:605
 msgid ""
@@ -5871,19 +5856,19 @@ msgid ""
 "widget for building beautiful custom login pages."
 msgstr ""
 
-#: admin/partials/global-settings.php:1085
+#: admin/partials/global-settings.php:1097
 #: admin/partials/pm_extensions.php:1131
 #: admin/partials/premium_setting_option.php:511
 #: includes/class-profile-magic-extensions.php:616
 msgid "Elementor Integration"
 msgstr ""
 
-#: admin/partials/global-settings.php:1086
+#: admin/partials/global-settings.php:1098
 #: admin/partials/premium_setting_option.php:513
 msgid "Turn Elementor Integration on/off."
 msgstr ""
 
-#: admin/partials/global-settings.php:1089
+#: admin/partials/global-settings.php:1101
 #: admin/partials/pm_extensions.php:1142
 #: includes/class-profile-magic-extensions.php:618
 msgid ""
@@ -5892,50 +5877,50 @@ msgid ""
 "wanted with your favorite composer."
 msgstr ""
 
-#: admin/partials/global-settings.php:1099
+#: admin/partials/global-settings.php:1111
 #: admin/partials/premium_setting_option.php:522
 #: includes/class-profile-magic-extensions.php:629
 msgid "Customized Group Slugs"
 msgstr ""
 
-#: admin/partials/global-settings.php:1100
+#: admin/partials/global-settings.php:1112
 #: admin/partials/premium_setting_option.php:524
 msgid "Edit and define slugs in group permalinks."
 msgstr ""
 
-#: admin/partials/global-settings.php:1100
-#: admin/partials/global-settings.php:1115
-#: admin/partials/global-settings.php:1129
+#: admin/partials/global-settings.php:1112
+#: admin/partials/global-settings.php:1127
+#: admin/partials/global-settings.php:1141
 #: admin/partials/premium_setting_option.php:524
 #: admin/partials/premium_setting_option.php:535
 msgid "Customized"
 msgstr ""
 
-#: admin/partials/global-settings.php:1103
+#: admin/partials/global-settings.php:1115
 msgid ""
 "ProfileGrid Customized Group Slugs allows "
 "ProfileGrid to customize Group slugs and update "
 "SEO page title and description."
 msgstr ""
 
-#: admin/partials/global-settings.php:1114
-#: admin/partials/global-settings.php:1163
+#: admin/partials/global-settings.php:1126
+#: admin/partials/global-settings.php:1175
 #: admin/partials/premium_setting_option.php:533
 #: admin/partials/profile-magic-paypal-admin-display.php:116
 #: includes/class-profile-magic-extensions.php:642
 msgid "WooCommerce Customized Product Restrictions"
 msgstr ""
 
-#: admin/partials/global-settings.php:1115
+#: admin/partials/global-settings.php:1127
 #: admin/partials/premium_setting_option.php:535
 msgid ""
 "Turn WooCommerce Customized Product Restrictions "
 "on/off."
 msgstr ""
 
-#: admin/partials/global-settings.php:1118
-#: admin/partials/global-settings.php:1164
-#: admin/partials/global-settings.php:1167
+#: admin/partials/global-settings.php:1130
+#: admin/partials/global-settings.php:1176
+#: admin/partials/global-settings.php:1179
 #: admin/partials/profile-magic-paypal-admin-display.php:118
 #: includes/class-profile-magic-extensions.php:644
 msgid ""
@@ -5943,21 +5928,21 @@ msgid ""
 "to ProfileGrid Groups."
 msgstr ""
 
-#: admin/partials/global-settings.php:1128
-#: admin/partials/global-settings.php:1148
+#: admin/partials/global-settings.php:1140
+#: admin/partials/global-settings.php:1160
 #: admin/partials/profile-magic-paypal-admin-display.php:127
 #: includes/class-profile-magic-extensions.php:655
 msgid "Customized TeraWallet Integration"
 msgstr ""
 
-#: admin/partials/global-settings.php:1129
+#: admin/partials/global-settings.php:1141
 msgid ""
 "Turn Customized TeraWallet Integration on/off."
 msgstr ""
 
-#: admin/partials/global-settings.php:1132
-#: admin/partials/global-settings.php:1149
-#: admin/partials/global-settings.php:1152
+#: admin/partials/global-settings.php:1144
+#: admin/partials/global-settings.php:1161
+#: admin/partials/global-settings.php:1164
 #: includes/class-profile-magic-extensions.php:657
 msgid ""
 "Offers powerful Group based credit control to "
@@ -5967,25 +5952,25 @@ msgid ""
 "spendable on WooCommerce."
 msgstr ""
 
-#: admin/partials/global-settings.php:1150
-#: admin/partials/global-settings.php:1165
-#: admin/partials/global-settings.php:1180
-#: admin/partials/global-settings.php:1199
-#: admin/partials/global-settings.php:1226
-#: admin/partials/global-settings.php:1246
-#: admin/partials/global-settings.php:1263
-#: admin/partials/global-settings.php:1293
-#: admin/partials/global-settings.php:1313
-#: admin/partials/global-settings.php:1334
-#: admin/partials/global-settings.php:1347
-#: admin/partials/global-settings.php:1360
+#: admin/partials/global-settings.php:1162
+#: admin/partials/global-settings.php:1177
+#: admin/partials/global-settings.php:1192
+#: admin/partials/global-settings.php:1211
+#: admin/partials/global-settings.php:1238
+#: admin/partials/global-settings.php:1258
+#: admin/partials/global-settings.php:1275
+#: admin/partials/global-settings.php:1305
+#: admin/partials/global-settings.php:1325
+#: admin/partials/global-settings.php:1346
+#: admin/partials/global-settings.php:1359
+#: admin/partials/global-settings.php:1372
 msgid ""
 "<strong>Congratulations</strong>, you have "
 "successfully installed and activated this "
 "extension!"
 msgstr ""
 
-#: admin/partials/global-settings.php:1182
+#: admin/partials/global-settings.php:1194
 msgid ""
 "You can find options for this extension inside "
 "Dashboard &#8594; Appearance &#8594; Menus. When "
@@ -5995,13 +5980,13 @@ msgid ""
 "more details"
 msgstr ""
 
-#: admin/partials/global-settings.php:1184
-#: admin/partials/global-settings.php:1213
+#: admin/partials/global-settings.php:1196
+#: admin/partials/global-settings.php:1225
 #: admin/partials/security-settings.php:171
 msgid "here"
 msgstr ""
 
-#: admin/partials/global-settings.php:1207
+#: admin/partials/global-settings.php:1219
 #, php-format
 msgid ""
 "You will find event specific group options on "
@@ -6015,23 +6000,23 @@ msgid ""
 "membership groups. You can find more details"
 msgstr ""
 
-#: admin/partials/global-settings.php:1229
+#: admin/partials/global-settings.php:1241
 msgid ""
 "Stripe specific options are available in Payments "
 "section of the Core Settings."
 msgstr ""
 
-#: admin/partials/global-settings.php:1231
+#: admin/partials/global-settings.php:1243
 msgid "Go there now"
 msgstr ""
 
-#: admin/partials/global-settings.php:1245
+#: admin/partials/global-settings.php:1257
 #: admin/partials/premium_setting_option.php:245
 #: admin/partials/profile-magic-paypal-admin-display.php:44
 msgid "More power to your group managers!"
 msgstr ""
 
-#: admin/partials/global-settings.php:1249
+#: admin/partials/global-settings.php:1261
 msgid ""
 "Congratulations, your group managers now have "
 "additional powers to moderate group content and "
@@ -6039,7 +6024,7 @@ msgid ""
 "Settings tab on group pages."
 msgstr ""
 
-#: admin/partials/global-settings.php:1272
+#: admin/partials/global-settings.php:1284
 #, php-format
 msgid ""
 "Now add more than one group manager to a single "
@@ -6055,7 +6040,7 @@ msgid ""
 "other members as managers. "
 msgstr ""
 
-#: admin/partials/global-settings.php:1296
+#: admin/partials/global-settings.php:1308
 msgid ""
 "Your users can now add labels to their profiles "
 "to highlight additional information. The option "
@@ -6063,11 +6048,11 @@ msgid ""
 "profiles."
 msgstr ""
 
-#: admin/partials/global-settings.php:1298
+#: admin/partials/global-settings.php:1310
 msgid "Here are more details about this feature."
 msgstr ""
 
-#: admin/partials/global-settings.php:1321
+#: admin/partials/global-settings.php:1333
 #, php-format
 msgid ""
 "You can now add banners on your website which "
@@ -6081,7 +6066,7 @@ msgid ""
 "noreferrer\"> Learn more.</a> "
 msgstr ""
 
-#: admin/partials/global-settings.php:1337
+#: admin/partials/global-settings.php:1349
 msgid ""
 "You can now show featured membership groups on "
 "your website as widgets! Install the extension "
@@ -6092,25 +6077,25 @@ msgid ""
 "can fit inside any widget position."
 msgstr ""
 
-#: admin/partials/global-settings.php:1346
+#: admin/partials/global-settings.php:1358
 msgid ""
 "Restrict content with Elementor page builder."
 msgstr ""
 
-#: admin/partials/global-settings.php:1350
+#: admin/partials/global-settings.php:1362
 msgid ""
 "You can now restrict content with Elementor page "
 "builder."
 msgstr ""
 
-#: admin/partials/global-settings.php:1359
+#: admin/partials/global-settings.php:1371
 #: admin/partials/profile-magic-paypal-admin-display.php:107
 msgid ""
 "Building beautiful custom login pages with "
 "Elementor"
 msgstr ""
 
-#: admin/partials/global-settings.php:1363
+#: admin/partials/global-settings.php:1375
 msgid ""
 "You can now building beautiful custom login pages "
 "with Elementor page builder."
@@ -6427,7 +6412,6 @@ msgid "Enter a name for this Profile Section."
 msgstr ""
 
 #: admin/partials/manage-fields.php:509
-#: admin/partials/pg-offers.php:21
 #: admin/partials/user-manager.php:259
 msgid "Please Confirm"
 msgstr ""
@@ -6551,7 +6535,7 @@ msgid ""
 msgstr ""
 
 #: admin/partials/manage-groups.php:366
-#: includes/class-profile-magic-request.php:2629
+#: includes/class-profile-magic-request.php:2716
 msgid ""
 "Do you like ProfileGrid? Help us  make it better…"
 "Please rate it "
@@ -7038,9 +7022,9 @@ msgid ""
 msgstr ""
 
 #: admin/partials/pg-activation-wizard.php:429
-#: includes/class-profile-magic-request.php:6270
-#: includes/class-profile-magic-request.php:6357
-#: includes/class-profile-magic-request.php:6846
+#: includes/class-profile-magic-request.php:6353
+#: includes/class-profile-magic-request.php:6440
+#: includes/class-profile-magic-request.php:6929
 #: public/partials/themes/default/group-tpl.php:119
 msgid "Details"
 msgstr ""
@@ -7132,30 +7116,6 @@ msgstr ""
 msgid ""
 "You can download your purchased extensions from "
 "your %1$sOrder History%2$s page."
-msgstr ""
-
-#: admin/partials/pg-offers.php:6
-msgid "Offers"
-msgstr ""
-
-#: admin/partials/pg-offers.php:11
-msgid "Fetch Offers"
-msgstr ""
-
-#: admin/partials/pg-offers.php:27
-msgid ""
-"To fetch latest offers, we need to connect to the "
-"ProfileGrid server for a moment. No data related "
-"to you or your website will be stored or shared. "
-"Do you agree to proceed?"
-msgstr ""
-
-#: admin/partials/pg-offers.php:30
-msgid "I Agree"
-msgstr ""
-
-#: admin/partials/pg-offers.php:31
-msgid "I don't Agree"
 msgstr ""
 
 #: admin/partials/pm-export-users.php:31
@@ -7271,7 +7231,7 @@ msgstr ""
 #: admin/partials/pm-membership-requests.php:250
 #: includes/class-profile-magic-html-generator.php:2675
 #: includes/class-profile-magic-html-generator.php:2777
-#: includes/class-profile-magic-request.php:5591
+#: includes/class-profile-magic-request.php:5674
 msgid "Approve"
 msgstr ""
 
@@ -7279,7 +7239,7 @@ msgstr ""
 #: admin/partials/pm-membership-requests.php:251
 #: includes/class-profile-magic-html-generator.php:2610
 #: includes/class-profile-magic-html-generator.php:2739
-#: includes/class-profile-magic-request.php:5590
+#: includes/class-profile-magic-request.php:5673
 #: public/partials/themes/default/join-group-requests-tpl.php:4
 msgid "Decline"
 msgstr ""
@@ -7489,6 +7449,11 @@ msgstr ""
 msgid ""
 "Set the default order of users when the visitor "
 "first opens the user directory page."
+msgstr ""
+
+#: admin/partials/pm_extensions.php:34
+#: admin/partials/pm_extensions.php:1165
+msgid "Buy Now"
 msgstr ""
 
 #: admin/partials/pm_extensions.php:46
@@ -7891,6 +7856,46 @@ msgstr ""
 
 #: admin/partials/profile-tab-setting.php:86
 msgid "Profile Tab Show/Hide"
+msgstr ""
+
+#: admin/partials/rest-api-settings.php:5
+msgid "ProfileGrid REST API"
+msgstr ""
+
+#: admin/partials/rest-api-settings.php:7
+msgid ""
+"The REST API requires WordPress 5.7 or newer."
+msgstr ""
+
+#: admin/partials/rest-api-settings.php:17
+msgid "Enable read-only group access"
+msgstr ""
+
+#: admin/partials/rest-api-settings.php:20
+msgid "Integration user ID"
+msgstr ""
+
+#: admin/partials/rest-api-settings.php:23
+msgid ""
+"Use a dedicated Subscriber account. Create a "
+"WordPress Application Password on that account’s "
+"profile and use it over HTTPS. Requires WordPress "
+"5.7 or newer."
+msgstr ""
+
+#: admin/partials/rest-api-settings.php:27
+msgid "Approved group IDs"
+msgstr ""
+
+#: admin/partials/rest-api-settings.php:30
+msgid ""
+"Enter up to 100 group IDs, separated by commas or "
+"spaces. Hidden and password-protected groups are "
+"excluded."
+msgstr ""
+
+#: admin/partials/rest-api-settings.php:37
+msgid "Group collection URL"
 msgstr ""
 
 #: admin/partials/rmagic_settings.php:69
@@ -9513,7 +9518,7 @@ msgstr ""
 
 #: admin/partials/shortcode.php:1987
 #: blocks/index.js:2034
-#: includes/class-profile-magic-request.php:6461
+#: includes/class-profile-magic-request.php:6544
 msgid "About"
 msgstr ""
 
@@ -9554,7 +9559,7 @@ msgstr ""
 
 #: admin/partials/shortcode.php:2240
 #: blocks/index.js:991
-#: includes/class-profile-magic-request.php:6485
+#: includes/class-profile-magic-request.php:6568
 msgid "Notifications"
 msgstr ""
 
@@ -10113,7 +10118,7 @@ msgstr ""
 #: admin/partials/user-manager.php:294
 #: admin/partials/user-manager.php:461
 #: admin/partials/user-profile.php:106
-#: includes/class-profile-magic-request.php:4749
+#: includes/class-profile-magic-request.php:4832
 #: public/partials/themes/default/edit-group-member-tpl.php:6
 msgid "Activate"
 msgstr ""
@@ -10178,8 +10183,8 @@ msgid "Show more details"
 msgstr ""
 
 #: admin/partials/user-manager.php:496
-#: includes/class-profile-magic-request.php:4789
-#: includes/class-profile-magic-request.php:4918
+#: includes/class-profile-magic-request.php:4872
+#: includes/class-profile-magic-request.php:5001
 msgid "No user matches your search."
 msgstr ""
 
@@ -11088,11 +11093,11 @@ msgid "Download"
 msgstr ""
 
 #: includes/class-profile-magic-friends-integration.php:292
-#: includes/class-profile-magic-request.php:4471
-#: includes/class-profile-magic-request.php:4473
-#: includes/class-profile-magic-request.php:4763
-#: includes/class-profile-magic-request.php:4769
-#: includes/class-profile-magic-request.php:5598
+#: includes/class-profile-magic-request.php:4554
+#: includes/class-profile-magic-request.php:4556
+#: includes/class-profile-magic-request.php:4846
+#: includes/class-profile-magic-request.php:4852
+#: includes/class-profile-magic-request.php:5681
 #: public/class-profile-magic-notifications.php:971
 #: public/class-profile-magic-public.php:2305
 #: public/partials/themes/default/edit-group-blog-tpl.php:8
@@ -11326,7 +11331,7 @@ msgstr ""
 
 #: includes/class-profile-magic-html-generator.php:1013
 #: includes/class-profile-magic-html-generator.php:2098
-#: includes/class-profile-magic-request.php:4467
+#: includes/class-profile-magic-request.php:4550
 #: public/partials/themes/default/edit-group-blog-tpl.php:6
 msgid "Access Control"
 msgstr ""
@@ -11555,8 +11560,8 @@ msgid "User successfully Suspended."
 msgstr ""
 
 #: includes/class-profile-magic-html-generator.php:1936
-#: includes/class-profile-magic-request.php:4761
-#: includes/class-profile-magic-request.php:4767
+#: includes/class-profile-magic-request.php:4844
+#: includes/class-profile-magic-request.php:4850
 #: public/partials/themes/default/forget-password-form-tpl.php:74
 #: public/partials/themes/default/password-reset-form-tpl.php:54
 msgid "Reset Password"
@@ -11639,7 +11644,7 @@ msgid ""
 msgstr ""
 
 #: includes/class-profile-magic-html-generator.php:2512
-#: includes/class-profile-magic-request.php:5248
+#: includes/class-profile-magic-request.php:5331
 #: public/partials/themes/default/user-group-tab-tpl.php:49
 msgid "Leave Group"
 msgstr ""
@@ -11692,12 +11697,12 @@ msgid "Payment"
 msgstr ""
 
 #: includes/class-profile-magic-html-generator.php:2704
-#: includes/class-profile-magic-request.php:5265
-#: includes/class-profile-magic-request.php:5292
-#: includes/class-profile-magic-request.php:5321
-#: includes/class-profile-magic-request.php:5336
-#: includes/class-profile-magic-request.php:6269
-#: includes/class-profile-magic-request.php:6356
+#: includes/class-profile-magic-request.php:5348
+#: includes/class-profile-magic-request.php:5375
+#: includes/class-profile-magic-request.php:5404
+#: includes/class-profile-magic-request.php:5419
+#: includes/class-profile-magic-request.php:6352
+#: includes/class-profile-magic-request.php:6439
 msgid "Join Group"
 msgstr ""
 
@@ -12096,100 +12101,100 @@ msgstr ""
 msgid "Taiwan"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:2636
+#: includes/class-profile-magic-request.php:2723
 msgid " stars on "
 msgstr ""
 
-#: includes/class-profile-magic-request.php:2636
+#: includes/class-profile-magic-request.php:2723
 msgid "WordPress.org"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:3264
+#: includes/class-profile-magic-request.php:3351
 #: public/class-profile-magic-public.php:2393
 msgid "PayPal"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:3268
+#: includes/class-profile-magic-request.php:3355
 msgid "Stripe"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:3272
+#: includes/class-profile-magic-request.php:3359
 msgid "myCred"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:3276
+#: includes/class-profile-magic-request.php:3363
 msgid "TeraWallet"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:4393
+#: includes/class-profile-magic-request.php:4476
 msgid "Last Modified"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:4394
+#: includes/class-profile-magic-request.php:4477
 msgid "Author"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:4466
+#: includes/class-profile-magic-request.php:4549
 #: public/partials/themes/default/edit-group-blog-tpl.php:5
 msgid "Change Status"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:4469
+#: includes/class-profile-magic-request.php:4552
 #: public/partials/themes/default/edit-group-blog-tpl.php:7
 msgid "Add Note"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:4487
+#: includes/class-profile-magic-request.php:4570
 msgid "No blog posts matches your search."
 msgstr ""
 
-#: includes/class-profile-magic-request.php:4491
+#: includes/class-profile-magic-request.php:4574
 msgid ""
 "No blog posts have been written by members of "
 "this group."
 msgstr ""
 
-#: includes/class-profile-magic-request.php:4625
+#: includes/class-profile-magic-request.php:4708
 msgid "Author is suspended"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:4715
+#: includes/class-profile-magic-request.php:4798
 msgid "Joined on"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:4751
+#: includes/class-profile-magic-request.php:4834
 #: public/partials/themes/default/edit-group-member-tpl.php:5
 msgid "Suspend"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:4764
-#: includes/class-profile-magic-request.php:4770
+#: includes/class-profile-magic-request.php:4847
+#: includes/class-profile-magic-request.php:4853
 #: public/class-profile-magic-public.php:4901
 #: public/partials/themes/default/edit-profile-shortcode-tpl.php:33
 #: public/partials/themes/default/edit-profile-tpl.php:32
 msgid "Edit Profile"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:4794
+#: includes/class-profile-magic-request.php:4877
 msgid ""
 "There are no members in this group. You can start "
 "inviting new members by clicking <i>Add</i> "
 "Button."
 msgstr ""
 
-#: includes/class-profile-magic-request.php:4923
+#: includes/class-profile-magic-request.php:5006
 msgid "There are no members in this group."
 msgstr ""
 
-#: includes/class-profile-magic-request.php:5063
+#: includes/class-profile-magic-request.php:5146
 msgid "A Manager Left the Group"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:5064
+#: includes/class-profile-magic-request.php:5147
 msgid "Hello,"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:5067
+#: includes/class-profile-magic-request.php:5150
 msgid ""
 "A {{group_admin_label}} has left the group "
 "{{group_name}}. Consequently, this group is "
@@ -12205,7 +12210,7 @@ msgid ""
 "{{group_name}} will be redirected to you."
 msgstr ""
 
-#: includes/class-profile-magic-request.php:5069
+#: includes/class-profile-magic-request.php:5152
 msgid ""
 "A {{group_admin_label}} has left the group "
 "{{group_name}}. Consequently, this group is "
@@ -12219,93 +12224,93 @@ msgid ""
 "be redirected to you."
 msgstr ""
 
-#: includes/class-profile-magic-request.php:5072
+#: includes/class-profile-magic-request.php:5155
 msgid "Regards."
 msgstr ""
 
-#: includes/class-profile-magic-request.php:5558
+#: includes/class-profile-magic-request.php:5641
 msgid "Request Sent On"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:5607
+#: includes/class-profile-magic-request.php:5690
 msgid "There are no pending membership requests."
 msgstr ""
 
-#: includes/class-profile-magic-request.php:5881
+#: includes/class-profile-magic-request.php:5964
 msgid "Accepted Terms & Condition"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:5883
-#: includes/class-profile-magic-request.php:5911
+#: includes/class-profile-magic-request.php:5966
+#: includes/class-profile-magic-request.php:5994
 msgid "Rejected Terms & Conditions"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:5959
+#: includes/class-profile-magic-request.php:6042
 msgid "Click to create page for this group"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:5962
+#: includes/class-profile-magic-request.php:6045
 msgid "Click to edit the page for this group"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:6114
+#: includes/class-profile-magic-request.php:6197
 msgid ""
 "No groups found. Check back later or create a new "
 "group!"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:6220
+#: includes/class-profile-magic-request.php:6303
 #, php-format
 msgid "+%d more"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:6261
-#: includes/class-profile-magic-request.php:6348
+#: includes/class-profile-magic-request.php:6344
+#: includes/class-profile-magic-request.php:6431
 #, php-format
 msgid "%1$d/%2$d Members"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:6263
-#: includes/class-profile-magic-request.php:6350
+#: includes/class-profile-magic-request.php:6346
+#: includes/class-profile-magic-request.php:6433
 #, php-format
 msgid "%d Member Limit"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:6266
-#: includes/class-profile-magic-request.php:6353
+#: includes/class-profile-magic-request.php:6349
+#: includes/class-profile-magic-request.php:6436
 #, php-format
 msgid "%d Member"
 msgid_plural "%d Members"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/class-profile-magic-request.php:6269
-#: includes/class-profile-magic-request.php:6356
+#: includes/class-profile-magic-request.php:6352
+#: includes/class-profile-magic-request.php:6439
 msgid "Request Access"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:6285
-#: includes/class-profile-magic-request.php:6372
+#: includes/class-profile-magic-request.php:6368
+#: includes/class-profile-magic-request.php:6455
 msgid "PAID"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:6306
-#: includes/class-profile-magic-request.php:6393
+#: includes/class-profile-magic-request.php:6389
+#: includes/class-profile-magic-request.php:6476
 #, php-format
 msgid "%d Seat Left"
 msgid_plural "%d Seats Left"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/class-profile-magic-request.php:6441
+#: includes/class-profile-magic-request.php:6524
 msgid "Update Image"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:6479
+#: includes/class-profile-magic-request.php:6562
 msgid "Messages"
 msgstr ""
 
-#: includes/class-profile-magic-request.php:7198
+#: includes/class-profile-magic-request.php:7281
 #: public/partials/themes/default/profile-tpl.php:72
 #: public/partials/themes/profile_1/profile-tpl.php:50
 #: public/partials/themes/profile_2/profile-tpl.php:70
@@ -12316,6 +12321,64 @@ msgstr ""
 #: public/partials/themes/profile_7/profile-tpl.php:71
 #: widgets/login-form.php:180
 msgid "more groups"
+msgstr ""
+
+#: includes/class-profile-magic-rest-api.php:47
+msgid ""
+"ProfileGrid REST API is unavailable for this "
+"request."
+msgstr ""
+
+#: includes/class-profile-magic-rest-api.php:53
+msgid ""
+"A WordPress Application Password is required."
+msgstr ""
+
+#: includes/class-profile-magic-rest-api.php:58
+msgid ""
+"This account does not have access to the "
+"ProfileGrid REST API."
+msgstr ""
+
+#: includes/class-profile-magic-rest-api.php:88
+msgid "Group not found."
+msgstr ""
+
+#: includes/class-profile-magic-rest-api.php:101
+msgid "Group data is unavailable."
+msgstr ""
+
+#: includes/class-profile-magic-rest-api.php:172
+msgid ""
+"REST API is disabled. Enter an existing site user "
+"with read access and up to 100 valid group IDs. "
+"WordPress 5.7 or newer is required."
+msgstr ""
+
+#: includes/class-profile-magic-rest-api.php:193
+msgid ""
+"ProfileGrid 6.0.0.2 removed the legacy REST API "
+"(profilegrid/v1) and the APIs / Webhooks "
+"settings. This site has saved settings from that "
+"screen. ProfileGrid now offers an opt-in, read-"
+"only group API (profilegrid/v2). It requires new "
+"settings and a WordPress Application Password. "
+"Legacy write operations and webhooks are "
+"unavailable in v2."
+msgstr ""
+
+#: includes/class-profile-magic-rest-api.php:198
+msgid "REST API settings"
+msgstr ""
+
+#: includes/class-profile-magic-rest-api.php:199
+#: public/class-profile-magic-public.php:6770
+msgid "Dismiss"
+msgstr ""
+
+#: includes/class-profile-magic-rest-api.php:208
+msgid ""
+"You do not have permission to dismiss this notice."
 msgstr ""
 
 #: includes/country_option_list.php:1
@@ -15937,10 +16000,6 @@ msgstr ""
 
 #: public/class-profile-magic-public.php:6767
 msgid "You have {{count}} unread messages"
-msgstr ""
-
-#: public/class-profile-magic-public.php:6770
-msgid "Dismiss"
 msgstr ""
 
 #: public/partials/coverimg_crop.php:47

@@ -3,9 +3,9 @@ Contributors: profilegrid, metagauss
 Donate link: http://profilegrid.co
 Tags: user profile, community, membership, profile, profile-widget
 Requires at least: 3.5
-Tested up to: 7.0
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 6.0.0.8
+Stable tag: 6.0.0.9
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -237,6 +237,18 @@ A selection of readymade profile page layouts to chose from! Each layout is uniq
 * Whitelist IPs
 * Blacklist IPs
 
+= REST API =
+
+ProfileGrid provides an opt-in, read-only group API for integrations. It requires WordPress 5.7 or newer, HTTPS, and WordPress Application Passwords.
+
+1. Create a dedicated WordPress Subscriber account and generate an Application Password on its user profile.
+2. In ProfileGrid > Global Settings > REST API, enter the account's numeric WordPress user ID and up to 100 approved ProfileGrid group IDs. Enable read-only access and save.
+3. Send the integration account's username and Application Password using HTTP Basic authentication over HTTPS. Use the group collection URL shown on the settings screen.
+
+* `GET /wp-json/profilegrid/v2/groups` lists approved, visible groups by ascending ID. Use `page` (default 1) and `per_page` (default 20, maximum 50). `X-WP-Total` and `X-WP-TotalPages` count visible groups only.
+* `GET /wp-json/profilegrid/v2/groups/{id}` returns one approved, visible group. Hidden, password-protected, unapproved, and missing groups all return 404 for an authenticated integration account.
+* Responses include `id`, `name`, and `description` as plain data. The API stays disabled on upgrades until an administrator enables it. Integrations that read group data through `profilegrid/v1` can switch to these routes and use WordPress Application Passwords. Legacy write operations and webhooks are unavailable in v2.
+
 = Email Notifications (Global) =
 
 * Send notifications to site admin
@@ -353,7 +365,7 @@ Integrate ProfileGrid user profile properties and sign up system with the immens
 * bbPress Custom User Profiles Fields.
 * Edit bbPress User Profiles
 
-[Free bbPress Integration](https://profilegrid.co/extensions/bbpress-integration/https://profilegrid.co/extensions/bbpress-integration/)
+[Free bbPress Integration](https://profilegrid.co/extensions/bbpress-integration/)
 
 = User Geolocation Maps =
 
@@ -665,6 +677,11 @@ Yes, you can change field order of custom fields by drag and drop method in dash
 
 == Changelog ==
 
+= 6.0.0.9 December 21, 2026 =
+* Added: An opt-in, read-only group REST API (`profilegrid/v2`). ProfileGrid 6.0.0.2 removed the legacy REST API (`profilegrid/v1`) and the APIs / Webhooks settings. Group integrations can migrate through ProfileGrid > Global Settings > REST API using WordPress Application Passwords. Legacy write operations and webhooks are unavailable in v2.
+* Added: An upgrade notice for site administrators when legacy API settings are saved.
+* Multiple bug fixes and improvements.
+
 = 6.0.0.8: December 2, 2026 =
 * Fixed: Restored Associated WP Role assignment during front-end registration for roles with custom capabilities while continuing to block elevated WordPress core capabilities.
 
@@ -694,6 +711,7 @@ Yes, you can change field order of custom fields by drag and drop method in dash
 
 = 6.0.0.2: September 05, 2026 =
 * Added: Security improvements.
+* Removed: The legacy ProfileGrid REST API (`profilegrid/v1`) and the APIs / Webhooks settings. See the 6.0.0.9 release notes for the replacement group API.
 
 = 6.0.0.1: July 24, 2026 =
 * Added: Security improvements.
@@ -1661,6 +1679,9 @@ Yes, you can change field order of custom fields by drag and drop method in dash
 
 
 == Upgrade Notice ==
+
+= 6.0.0.9 December 21, 2026 =
+Migrate legacy group integrations to the opt-in, read-only v2 API in Global Settings > REST API. Use WordPress Application Passwords.
 
 = 6.0.0.8: December 2, 2026 =
 Restores group-specific WordPress role assignment for safe custom capabilities while preserving registration privilege-escalation protection.

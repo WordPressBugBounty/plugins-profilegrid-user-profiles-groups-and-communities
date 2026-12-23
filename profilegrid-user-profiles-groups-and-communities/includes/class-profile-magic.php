@@ -75,6 +75,7 @@ class Profile_Magic {
 				$this->define_global_hooks();
 		$this->define_admin_hooks();
 		$this->define_public_hooks();
+		$this->define_rest_api_hooks();
 		$this->define_access_hooks();
 				$this->define_notification_hooks();
 		$this->define_smtp_connection();
@@ -118,6 +119,7 @@ class Profile_Magic {
 
 		require_once plugin_dir_path( dirname( __FILE__ ) ) . 'includes/class-profile-magic-dbhandler.php';
 		require_once plugin_dir_path( dirname( __FILE__ ) ) . 'includes/class-profile-magic-request.php';
+		require_once plugin_dir_path( dirname( __FILE__ ) ) . 'includes/class-profile-magic-rest-api.php';
 		require_once plugin_dir_path( dirname( __FILE__ ) ) . 'includes/class-profile-magic-sanitized.php';
 		require_once plugin_dir_path( dirname( __FILE__ ) ) . 'includes/class-profile-magic-custom-fields.php';
 		require_once plugin_dir_path( dirname( __FILE__ ) ) . 'includes/class-profile-magic-smtp.php';
@@ -196,6 +198,16 @@ class Profile_Magic {
 		$this->loader->add_action('block_categories_all',  $plugin_block, 'profilegrid_add_block_categories');
 	}
 
+	private function define_rest_api_hooks() {
+		$rest_api = new Profile_Magic_REST_API();
+		$this->loader->add_action( 'rest_api_init', $rest_api, 'register_routes' );
+		$this->loader->add_filter( 'rest_pre_serve_request', $rest_api, 'send_cache_header', 10, 4 );
+		$this->loader->add_action( 'admin_init', $rest_api, 'register_settings' );
+		$this->loader->add_action( 'admin_menu', $rest_api, 'register_settings_page' );
+		$this->loader->add_action( 'admin_notices', $rest_api, 'show_migration_notice' );
+		$this->loader->add_action( 'admin_post_pg_dismiss_rest_migration_notice', $rest_api, 'dismiss_migration_notice' );
+	}
+
 	private function define_admin_hooks() {
 
 		$plugin_admin = new Profile_Magic_Admin( $this->get_profile_magic(), $this->get_version() );
@@ -204,6 +216,7 @@ class Profile_Magic {
 		$this->loader->add_action( 'admin_init', $plugin_admin, 'pg_remove_legacy_password_copies' );
 		$this->loader->add_action( 'admin_enqueue_scripts', $plugin_admin, 'enqueue_styles' );
 		$this->loader->add_action( 'admin_enqueue_scripts', $plugin_admin, 'enqueue_scripts' );
+		$this->loader->add_action( 'admin_footer-plugins.php', $plugin_admin, 'profile_magic_show_feedback_form' );
 		$this->loader->add_action( 'admin_menu', $plugin_admin, 'profile_magic_admin_menu' );
 				$this->loader->add_action( 'admin_menu', $plugin_admin, 'profile_magic_admin_menu_for_extensions', 500000 );
 		$this->loader->add_action( 'wp_ajax_pm_set_field_order', $plugin_admin, 'profile_magic_set_field_order' );
@@ -261,7 +274,6 @@ class Profile_Magic {
 				$this->loader->add_filter( 'register_post_type_args', $plugin_admin, 'pm_change_users_blog_post_types_slug', 10, 2 );
 				$this->loader->add_action( 'admin_init', $plugin_admin, 'pm_custom_permalink_option' );
 				$this->loader->add_action( 'admin_init', $plugin_admin, 'pm_save_custom_permalink_option' );
-				$this->loader->add_action( 'wp_ajax_pg_fetch_offers', $plugin_admin, 'pg_fetch_offers' );
                                 
 				$this->loader->add_action( 'wp_ajax_pm_wizard_update_group_icon', $plugin_admin, 'pm_wizard_update_group_icon' );
 				$this->loader->add_action( 'wp_ajax_pm_submit_group_wizard_form', $plugin_admin, 'pm_submit_group_wizard_form' );
